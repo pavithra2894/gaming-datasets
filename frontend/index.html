@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gaming Behavior and Productivity Analytics</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-badge">GBP</div>
+        <div>
+          <h1>Analysis of Gaming Hours vs Academic and Work Performance</h1>
+          <p class="subtitle">Gaming Behavior &amp; Productivity Analytics — Rows U0001 to U0010 (14 Columns)</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <span id="statusBadge" class="status-pill">Connecting...</span>
+        <button id="refreshPipelineBtn" class="btn btn-primary" type="button">Refresh Pipeline</button>
+      </div>
+    </header>
+
+    <section class="scope-banner card">
+      <div class="scope-stats">
+        <span><strong>1,000</strong> Original CSV Records</span>
+        <span><strong>10</strong> Selected (U0001–U0010)</span>
+        <span><strong>14</strong> Columns (8 Numeric, 6 Non-Numeric)</span>
+        <span><strong>0</strong> Missing | <strong>0</strong> Duplicates</span>
+      </div>
+      <p class="scope-note" id="scopeNote">
+        Important: Findings describe these 10 records (U0001 to U0010) only and are not generalized to all gamers or students. Questions explore associations, not proof of cause and effect.
+      </p>
+    </section>
+
+    <section class="filter-bar card">
+      <div class="filter-group">
+        <label for="occupationFilter">Occupation</label>
+        <select id="occupationFilter"><option value="All">All Occupations</option></select>
+      </div>
+      <div class="filter-group">
+        <label for="gameTypeFilter">Game Type</label>
+        <select id="gameTypeFilter"><option value="All">All Game Types</option></select>
+      </div>
+      <div class="filter-group">
+        <label for="gamingTimeFilter">Primary Gaming Time</label>
+        <select id="gamingTimeFilter"><option value="All">All Time Slots</option></select>
+      </div>
+      <div class="filter-group">
+        <label for="impactFilter">Performance Impact</label>
+        <select id="impactFilter"><option value="All">All Impacts</option></select>
+      </div>
+      <div class="filter-actions">
+        <button id="resetFiltersBtn" class="btn btn-secondary" type="button">Reset Filters</button>
+      </div>
+    </section>
+
+    <section class="kpi-grid">
+      <article class="kpi-card">
+        <span class="kpi-label">Selected Records</span>
+        <strong class="kpi-value" id="kpiRecords">--</strong>
+        <span class="kpi-sub">U0001 to U0010 (14 Columns)</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">Avg Gaming / Day</span>
+        <strong class="kpi-value accent-cyan" id="kpiDailyGaming">--</strong>
+        <span class="kpi-sub" id="kpiWeeklyGaming">Weekly: -- hrs</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">Avg Sleep</span>
+        <strong class="kpi-value accent-emerald" id="kpiSleep">--</strong>
+        <span class="kpi-sub">Hours per night</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">Avg Focus Score</span>
+        <strong class="kpi-value accent-violet" id="kpiFocus">--</strong>
+        <span class="kpi-sub" id="kpiStress">Avg Stress: -- / 10</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">Avg Productivity</span>
+        <strong class="kpi-value accent-amber" id="kpiProductivity">--</strong>
+        <span class="kpi-sub" id="kpiScore">Avg Score: --</span>
+      </article>
+    </section>
+
+    <section class="charts-grid">
+      <article class="card chart-card">
+        <div class="card-header">
+          <h2>P06: Gaming Hours vs Sleep Hours</h2>
+          <span class="tag">Comparison Chart</span>
+        </div>
+        <canvas id="gamingSleepChart" width="620" height="280"></canvas>
+        <div class="chart-legend">
+          <span><i class="dot dot-cyan"></i> Daily Gaming Hours</span>
+          <span><i class="dot dot-emerald"></i> Sleep Hours</span>
+        </div>
+      </article>
+
+      <article class="card chart-card">
+        <div class="card-header">
+          <h2>P07: Gaming Time vs Performance Score</h2>
+          <span class="tag">Scatter Plot</span>
+        </div>
+        <canvas id="scatterChart" width="620" height="280"></canvas>
+        <div class="chart-legend">
+          <span><i class="dot dot-emerald"></i> Positive</span>
+          <span><i class="dot dot-amber"></i> Neutral</span>
+          <span><i class="dot dot-rose"></i> Negative</span>
+        </div>
+      </article>
+
+      <article class="card chart-card">
+        <div class="card-header">
+          <h2>P08: Gaming Bracket vs Productivity</h2>
+          <span class="tag">Comparison Chart</span>
+        </div>
+        <canvas id="productivityChart" width="620" height="280"></canvas>
+        <div class="chart-legend">
+          <span><i class="dot dot-violet"></i> Avg Productivity</span>
+          <span><i class="dot dot-amber"></i> Avg Daily Gaming (h)</span>
+        </div>
+      </article>
+
+      <article class="card chart-card">
+        <div class="card-header">
+          <h2>P10: Performance Impact Distribution</h2>
+          <span class="tag">Category Distribution</span>
+        </div>
+        <canvas id="impactChart" width="620" height="280"></canvas>
+        <div class="chart-legend">
+          <span><i class="dot dot-emerald"></i> Positive</span>
+          <span><i class="dot dot-amber"></i> Neutral</span>
+          <span><i class="dot dot-rose"></i> Negative</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="insights-section card">
+      <div class="card-header">
+        <h2>Problem Statements (P01–P10) — U0001 to U0010</h2>
+        <span class="tag">Associative Analysis</span>
+      </div>
+      <div class="questions-grid" id="questionsGrid"></div>
+    </section>
+
+    <section class="insights-section card">
+      <div class="card-header">
+        <h2>Observed Associations (Non-Causal)</h2>
+        <span class="tag">Pearson r</span>
+      </div>
+      <div class="insights-grid" id="correlationGrid"></div>
+    </section>
+
+    <section class="tables-grid">
+      <article class="card table-card">
+        <div class="card-header">
+          <h2>Numeric Summary (8 Numeric Columns)</h2>
+          <span class="tag">Pandas Stats</span>
+        </div>
+        <div class="table-wrap">
+          <table id="statsTable">
+            <thead>
+              <tr>
+                <th>Metric</th>
+                <th>Count</th>
+                <th>Mean</th>
+                <th>Median</th>
+                <th>Std Dev</th>
+                <th>Min</th>
+                <th>Max</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="card table-card">
+        <div class="card-header">
+          <h2>Selected Records (U0001–U0010)</h2>
+          <span class="tag">Click headers to sort</span>
+        </div>
+        <div class="table-wrap">
+          <table id="recordsTable">
+            <thead>
+              <tr>
+                <th data-key="User_ID">User</th>
+                <th data-key="Age">Age</th>
+                <th data-key="Gender">Gender</th>
+                <th data-key="Occupation">Occupation</th>
+                <th data-key="Game_Type">Game</th>
+                <th data-key="Daily_Gaming_Hours">Daily (h)</th>
+                <th data-key="Weekly_Gaming_Hours">Weekly (h)</th>
+                <th data-key="Primary_Gaming_Time">Time</th>
+                <th data-key="Sleep_Hours">Sleep (h)</th>
+                <th data-key="Stress_Level">Stress</th>
+                <th data-key="Focus_Level">Focus</th>
+                <th data-key="Academic_or_Work_Score">Score</th>
+                <th data-key="Productivity_Level">Productivity</th>
+                <th data-key="Performance_Impact">Impact</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+
+    <section class="card gallery-section">
+      <div class="card-header">
+        <h2>Python Matplotlib Visualizations (P06–P10)</h2>
+        <span class="tag">High-DPI Exports</span>
+      </div>
+      <div class="gallery-grid" id="chartGallery">
+        <figure><img src="/api/charts/gaming_vs_sleep_comparison.png" alt="P06 Gaming vs Sleep" loading="lazy" /><figcaption>P06: Gaming vs Sleep Comparison</figcaption></figure>
+        <figure><img src="/api/charts/gaming_vs_score_scatter.png" alt="P07 Gaming vs Score Scatter" loading="lazy" /><figcaption>P07: Gaming vs Score Scatter Plot</figcaption></figure>
+        <figure><img src="/api/charts/gaming_vs_productivity_comparison.png" alt="P08 Gaming vs Productivity" loading="lazy" /><figcaption>P08: Gaming vs Productivity Comparison</figcaption></figure>
+        <figure><img src="/api/charts/user_gaming_rankings.png" alt="P09 User Gaming Rankings" loading="lazy" /><figcaption>P09: User Gaming Rankings</figcaption></figure>
+        <figure><img src="/api/charts/performance_impact_distribution.png" alt="P10 Impact Distribution" loading="lazy" /><figcaption>P10: Impact Category Distribution</figcaption></figure>
+      </div>
+    </section>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
