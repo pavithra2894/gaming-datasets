@@ -1,0 +1,1001 @@
+User_ID,Age,Gender,Occupation,Game_Type,Daily_Gaming_Hours,Weekly_Gaming_Hours,Primary_Gaming_Time,Sleep_Hours,Stress_Level,Focus_Level,Academic_or_Work_Score,Productivity_Level,Performance_Impact
+U0001,20,Male,Student,FPS,4.8,33.6,Late Night,5.4,8,4,60.0,58,Negative
+U0002,24,Female,Software Engineer,Strategy,1.2,8.4,Evening,7.6,3,9,89.0,91,Positive
+U0003,19,Male,College Student,MOBA,3.9,27.3,Late Night,5.8,7,5,65.0,64,Negative
+U0004,28,Female,Data Analyst,Casual,0.9,6.3,Evening,8.1,2,9,92.0,93,Positive
+U0005,22,Non-Binary,Designer,RPG,2.4,16.8,Evening,6.8,5,7,78.0,77,Neutral
+U0006,21,Male,College Student,FPS,5.4,37.8,Late Night,5.1,9,4,54.0,52,Negative
+U0007,31,Female,Marketing Specialist,Casual,1.1,7.7,Afternoon,7.4,3,8,86.0,88,Positive
+U0008,26,Male,Software Engineer,MOBA,2.8,19.6,Evening,6.5,6,7,74.0,75,Neutral
+U0009,18,Female,Student,Sports,1.6,11.2,Afternoon,7.3,4,8,82.0,84,Neutral
+U0010,29,Male,Data Analyst,Strategy,3.2,22.4,Late Night,6.2,7,6,70.0,71,Negative
+U0011,34,Female,College Student,RPG,3.5,24.3,Evening,6.6,4,5,74.4,76,Negative
+U0012,26,Female,College Student,Strategy,4.1,28.3,Late Night,5.5,6,4,60.4,59,Negative
+U0013,18,Female,Software Engineer,Casual,4.9,33.8,Evening,6.7,4,5,67.6,71,Negative
+U0014,17,Male,Software Engineer,Sports,3.5,24.1,Evening,6.5,4,6,79.1,78,Negative
+U0015,25,Male,College Student,RPG,5.3,36.5,Afternoon,7.1,8,5,69.4,68,Negative
+U0016,28,Female,Marketing Specialist,RPG,2.4,17.0,Morning,7.7,2,6,81.9,79,Neutral
+U0017,31,Male,Designer,RPG,3.0,20.1,Evening,7.0,2,6,92.3,91,Neutral
+U0018,28,Male,Marketing Specialist,MOBA,1.9,14.2,Evening,7.3,4,6,83.6,85,Neutral
+U0019,20,Female,College Student,MOBA,1.7,12.4,Evening,7.7,1,6,83.9,84,Positive
+U0020,32,Female,Student,RPG,2.6,17.5,Late Night,5.4,4,6,76.9,80,Negative
+U0021,28,Male,Designer,RPG,4.1,28.1,Morning,5.4,5,4,67.1,71,Negative
+U0022,22,Male,Marketing Specialist,MOBA,3.3,23.9,Afternoon,6.6,3,7,86.4,90,Negative
+U0023,26,Male,Marketing Specialist,RPG,0.5,2.7,Evening,8.3,1,8,98.0,99,Positive
+U0024,30,Non-Binary,College Student,MOBA,4.5,30.5,Afternoon,6.3,5,3,71.0,75,Negative
+U0025,30,Male,Designer,MOBA,2.4,16.7,Evening,6.8,4,5,76.4,71,Neutral
+U0026,32,Male,Data Analyst,Sports,6.2,44.1,Morning,5.2,9,1,49.9,52,Negative
+U0027,28,Female,Student,MOBA,3.1,22.6,Late Night,5.7,3,7,80.6,81,Negative
+U0028,20,Female,Designer,FPS,4.0,27.5,Evening,6.8,5,5,72.2,63,Negative
+U0029,33,Female,Designer,FPS,4.2,29.5,Late Night,5.0,4,5,71.1,71,Negative
+U0030,21,Male,Designer,RPG,3.0,21.1,Morning,7.0,4,5,80.3,82,Neutral
+U0031,19,Male,Data Analyst,Sports,1.4,9.8,Evening,7.6,1,7,86.5,84,Positive
+U0032,25,Male,Software Engineer,MOBA,2.1,15.0,Evening,7.2,2,6,81.2,81,Neutral
+U0033,24,Male,Student,MOBA,5.2,35.5,Afternoon,6.3,6,4,73.3,80,Negative
+U0034,18,Male,Student,Sports,2.6,18.7,Late Night,6.2,3,6,82.7,85,Negative
+U0035,32,Male,Data Analyst,Sports,1.3,9.7,Evening,8.6,2,7,93.6,89,Positive
+U0036,34,Male,Marketing Specialist,RPG,3.1,20.2,Late Night,5.5,5,5,75.5,79,Negative
+U0037,23,Female,Data Analyst,MOBA,2.4,17.5,Evening,6.7,4,7,84.4,85,Neutral
+U0038,25,Female,Marketing Specialist,Casual,2.9,20.3,Evening,7.1,3,6,78.5,80,Neutral
+U0039,24,Female,College Student,Sports,7.2,51.0,Late Night,4.5,8,1,49.0,53,Negative
+U0040,27,Male,Marketing Specialist,Casual,0.6,3.7,Evening,7.4,1,9,96.6,96,Positive
+U0041,23,Female,Software Engineer,Strategy,3.7,25.5,Evening,6.3,4,5,72.2,71,Negative
+U0042,31,Female,College Student,Casual,2.0,15.1,Evening,7.1,3,7,82.9,80,Neutral
+U0043,30,Male,Software Engineer,MOBA,0.5,3.2,Afternoon,8.0,1,9,98.0,97,Positive
+U0044,30,Female,Data Analyst,RPG,5.1,34.9,Late Night,5.9,8,4,64.9,70,Negative
+U0045,22,Male,Marketing Specialist,MOBA,5.1,35.3,Evening,5.7,6,4,61.5,60,Negative
+U0046,34,Male,Data Analyst,MOBA,2.9,20.0,Late Night,6.1,6,6,76.0,75,Negative
+U0047,23,Male,Designer,RPG,1.5,8.9,Evening,7.5,2,8,91.5,91,Positive
+U0048,33,Male,Designer,Casual,0.5,2.3,Morning,8.6,1,10,98.0,97,Positive
+U0049,35,Female,Designer,Sports,2.8,20.0,Evening,7.7,3,7,93.4,91,Neutral
+U0050,18,Male,Student,Sports,6.3,43.9,Late Night,5.4,7,3,58.8,60,Negative
+U0051,21,Female,Software Engineer,Strategy,3.1,22.1,Late Night,5.6,5,4,72.7,80,Negative
+U0052,26,Non-Binary,College Student,FPS,3.2,23.2,Afternoon,6.8,4,4,69.9,65,Negative
+U0053,31,Female,Marketing Specialist,Casual,0.9,6.4,Evening,7.5,1,8,97.2,97,Positive
+U0054,35,Female,Designer,MOBA,5.4,36.7,Late Night,4.8,7,2,51.5,56,Negative
+U0055,21,Male,Software Engineer,Sports,4.5,31.6,Morning,5.3,4,4,71.9,72,Negative
+U0056,26,Female,Marketing Specialist,Casual,3.1,22.0,Late Night,5.6,3,6,73.4,74,Negative
+U0057,28,Male,Marketing Specialist,MOBA,2.5,18.5,Afternoon,6.8,2,7,83.8,81,Neutral
+U0058,18,Male,Designer,Strategy,2.8,18.8,Late Night,6.5,6,7,82.8,80,Neutral
+U0059,18,Male,Data Analyst,Sports,1.6,11.6,Late Night,7.1,3,10,98.0,98,Positive
+U0060,30,Male,College Student,Strategy,3.2,23.2,Afternoon,6.7,4,5,82.7,83,Negative
+U0061,20,Male,Data Analyst,MOBA,4.9,34.3,Evening,6.8,6,2,63.0,60,Negative
+U0062,23,Female,Software Engineer,MOBA,2.6,18.4,Evening,6.9,2,6,87.7,92,Neutral
+U0063,18,Female,Marketing Specialist,FPS,2.3,14.8,Late Night,6.4,2,6,77.9,76,Neutral
+U0064,30,Male,Marketing Specialist,MOBA,1.3,9.1,Evening,8.9,2,6,91.0,97,Positive
+U0065,21,Male,College Student,FPS,4.1,29.4,Evening,6.6,4,5,74.4,75,Negative
+U0066,25,Male,Designer,Strategy,4.0,27.8,Late Night,6.1,5,4,63.7,62,Negative
+U0067,21,Female,Data Analyst,Sports,3.1,21.1,Late Night,6.6,5,5,73.3,70,Neutral
+U0068,18,Female,Designer,Casual,5.0,34.7,Late Night,5.9,7,3,62.8,59,Negative
+U0069,30,Female,College Student,Sports,3.1,22.0,Evening,6.3,3,5,86.6,86,Neutral
+U0070,34,Male,College Student,MOBA,1.0,7.4,Morning,8.0,1,9,98.0,95,Positive
+U0071,26,Male,Marketing Specialist,Casual,5.1,35.9,Late Night,5.1,8,3,58.2,56,Negative
+U0072,26,Male,Student,MOBA,3.7,25.9,Late Night,5.9,4,5,71.6,68,Negative
+U0073,31,Male,Software Engineer,RPG,2.2,14.8,Evening,7.2,1,7,91.2,93,Neutral
+U0074,24,Female,Software Engineer,Sports,1.1,8.1,Evening,7.4,1,8,98.0,98,Positive
+U0075,31,Female,Data Analyst,Sports,2.4,17.7,Evening,6.4,2,7,85.5,79,Neutral
+U0076,31,Male,Software Engineer,RPG,5.1,35.6,Morning,6.2,6,4,64.3,65,Negative
+U0077,33,Male,Designer,Casual,3.1,20.1,Evening,6.9,2,7,89.8,93,Neutral
+U0078,34,Male,Designer,Strategy,0.5,3.2,Evening,7.7,2,8,98.0,98,Positive
+U0079,20,Male,Designer,MOBA,4.1,28.4,Afternoon,6.1,4,5,78.9,77,Negative
+U0080,31,Male,Designer,Sports,3.7,25.4,Afternoon,6.3,6,5,71.2,71,Negative
+U0081,20,Male,Marketing Specialist,Casual,3.5,22.8,Late Night,5.6,6,5,72.0,76,Negative
+U0082,29,Female,Data Analyst,RPG,3.5,22.5,Afternoon,7.1,4,7,83.2,81,Negative
+U0083,24,Female,Marketing Specialist,Sports,2.6,19.3,Late Night,6.2,4,5,82.3,85,Negative
+U0084,22,Male,Designer,Sports,3.8,26.0,Late Night,6.6,5,5,71.8,73,Negative
+U0085,34,Male,Software Engineer,Casual,5.6,38.9,Late Night,5.7,8,1,48.0,48,Negative
+U0086,25,Male,Designer,Casual,3.8,27.3,Late Night,6.4,4,5,73.8,70,Negative
+U0087,21,Male,Data Analyst,Strategy,4.9,35.0,Late Night,5.9,6,4,63.2,62,Negative
+U0088,30,Female,Student,FPS,3.4,24.3,Evening,6.4,3,6,81.9,81,Negative
+U0089,23,Male,Software Engineer,Strategy,0.9,7.1,Morning,8.0,1,6,85.5,85,Positive
+U0090,33,Female,Software Engineer,RPG,2.5,17.5,Evening,6.7,2,5,80.9,82,Neutral
+U0091,34,Male,Student,Sports,1.0,6.2,Late Night,6.6,2,8,92.6,93,Neutral
+U0092,28,Male,College Student,RPG,4.2,30.6,Evening,6.6,3,6,74.3,79,Negative
+U0093,33,Female,Designer,RPG,2.6,19.1,Evening,6.5,4,4,79.0,79,Neutral
+U0094,26,Female,Student,Strategy,4.3,31.3,Late Night,4.8,5,3,65.4,61,Negative
+U0095,23,Male,Marketing Specialist,Casual,4.1,29.1,Late Night,5.3,5,6,78.3,80,Negative
+U0096,21,Male,Designer,RPG,3.4,24.8,Late Night,6.4,6,4,71.3,74,Negative
+U0097,33,Female,College Student,MOBA,5.6,39.6,Late Night,5.7,5,3,63.2,64,Negative
+U0098,21,Non-Binary,College Student,Casual,2.1,15.5,Morning,6.5,2,8,92.2,92,Neutral
+U0099,28,Male,Student,Strategy,3.5,23.0,Evening,7.3,6,5,73.2,72,Negative
+U0100,27,Male,Designer,FPS,1.3,9.3,Late Night,6.6,3,7,85.3,86,Neutral
+U0101,35,Male,Designer,MOBA,1.2,8.0,Evening,7.4,2,7,91.1,90,Positive
+U0102,28,Male,Student,MOBA,3.7,25.4,Late Night,6.1,5,5,75.6,74,Negative
+U0103,24,Male,Designer,Casual,6.3,44.2,Late Night,5.4,7,4,62.2,57,Negative
+U0104,29,Female,Student,FPS,4.5,32.5,Late Night,5.4,7,5,66.1,66,Negative
+U0105,21,Male,Software Engineer,RPG,0.7,4.7,Morning,7.7,1,7,92.9,98,Positive
+U0106,29,Male,College Student,Strategy,2.2,16.1,Morning,7.4,3,7,89.8,84,Neutral
+U0107,31,Male,Designer,Casual,3.2,22.9,Evening,6.3,4,5,75.1,78,Negative
+U0108,19,Female,Marketing Specialist,FPS,3.5,25.2,Late Night,5.1,5,2,59.1,60,Negative
+U0109,27,Female,Data Analyst,Casual,4.5,32.6,Evening,6.6,5,5,66.9,64,Negative
+U0110,19,Male,Student,FPS,3.0,20.4,Evening,6.4,4,7,77.8,76,Neutral
+U0111,20,Male,Student,FPS,5.1,36.1,Late Night,4.9,6,4,57.4,57,Negative
+U0112,19,Male,Student,Casual,1.8,12.6,Late Night,6.7,3,7,82.5,86,Neutral
+U0113,30,Male,Designer,Strategy,5.5,38.5,Late Night,5.2,7,1,50.6,52,Negative
+U0114,27,Male,Data Analyst,Sports,2.0,14.6,Late Night,5.9,4,6,79.3,79,Negative
+U0115,35,Female,Designer,FPS,2.9,19.3,Late Night,6.6,3,5,79.7,76,Neutral
+U0116,18,Female,Student,Sports,2.0,13.4,Evening,7.4,4,7,88.3,87,Neutral
+U0117,27,Female,College Student,MOBA,1.2,9.6,Afternoon,7.0,2,8,90.5,93,Positive
+U0118,34,Female,College Student,Casual,5.1,34.8,Late Night,4.9,7,3,61.9,63,Negative
+U0119,30,Male,College Student,FPS,3.5,25.1,Afternoon,6.3,3,4,71.0,71,Negative
+U0120,17,Female,Designer,RPG,3.8,26.1,Evening,6.8,3,5,76.7,75,Negative
+U0121,19,Male,Software Engineer,FPS,4.0,28.0,Evening,6.4,5,5,72.6,71,Negative
+U0122,29,Male,Data Analyst,FPS,4.0,27.5,Late Night,4.5,5,4,63.7,60,Negative
+U0123,36,Male,Data Analyst,FPS,0.5,3.8,Morning,7.6,1,9,98.0,99,Positive
+U0124,30,Male,Designer,MOBA,3.1,21.6,Afternoon,6.5,3,5,77.2,78,Neutral
+U0125,21,Female,Data Analyst,RPG,2.6,19.5,Afternoon,6.4,5,5,73.9,74,Neutral
+U0126,31,Male,Data Analyst,Strategy,4.3,31.9,Afternoon,6.5,5,4,75.0,75,Negative
+U0127,34,Male,Marketing Specialist,FPS,3.9,27.9,Evening,6.1,3,5,75.2,77,Negative
+U0128,19,Male,Data Analyst,RPG,3.0,21.8,Evening,6.6,4,5,73.6,77,Neutral
+U0129,35,Male,Designer,FPS,4.2,28.8,Evening,6.3,5,4,65.7,62,Negative
+U0130,33,Male,Designer,FPS,3.3,23.0,Evening,6.8,4,6,84.3,81,Negative
+U0131,36,Female,College Student,RPG,2.8,19.3,Evening,6.7,4,6,76.2,77,Neutral
+U0132,21,Female,Designer,Sports,4.8,34.0,Late Night,5.6,5,5,82.4,83,Negative
+U0133,30,Male,Marketing Specialist,MOBA,6.5,45.3,Late Night,4.4,7,1,47.5,44,Negative
+U0134,34,Female,College Student,RPG,2.9,19.4,Late Night,6.6,3,6,84.9,86,Neutral
+U0135,18,Female,College Student,RPG,3.2,20.3,Late Night,5.8,4,5,73.8,74,Negative
+U0136,33,Male,Designer,FPS,3.6,24.7,Evening,6.8,4,5,68.4,65,Negative
+U0137,20,Male,Student,MOBA,2.7,19.3,Afternoon,7.8,3,6,84.8,88,Neutral
+U0138,25,Female,Student,FPS,3.9,26.5,Late Night,5.3,7,3,58.3,62,Negative
+U0139,19,Male,Designer,Strategy,1.6,11.3,Evening,6.3,3,7,90.1,89,Neutral
+U0140,29,Female,Data Analyst,MOBA,2.8,19.6,Evening,7.0,4,6,82.5,83,Neutral
+U0141,30,Female,Marketing Specialist,RPG,4.0,27.8,Evening,6.8,5,2,58.4,57,Negative
+U0142,21,Male,Marketing Specialist,MOBA,1.7,11.4,Afternoon,6.5,4,8,92.0,92,Neutral
+U0143,31,Male,College Student,MOBA,4.2,28.7,Late Night,5.2,5,4,60.8,62,Negative
+U0144,23,Non-Binary,Designer,Sports,4.0,28.1,Late Night,5.5,5,4,76.7,73,Negative
+U0145,36,Male,Software Engineer,RPG,0.8,5.5,Afternoon,7.5,1,7,90.1,92,Positive
+U0146,17,Female,College Student,RPG,2.0,13.2,Evening,7.6,3,5,85.3,84,Neutral
+U0147,22,Female,Student,Casual,4.2,29.9,Late Night,6.5,5,4,70.6,72,Negative
+U0148,18,Female,Software Engineer,RPG,2.3,15.4,Afternoon,5.9,4,7,78.0,79,Negative
+U0149,20,Male,Software Engineer,Sports,3.6,24.8,Afternoon,6.3,3,6,75.5,77,Negative
+U0150,33,Male,Software Engineer,Sports,4.1,29.4,Late Night,6.0,6,2,62.2,58,Negative
+U0151,31,Male,Data Analyst,RPG,3.4,24.3,Late Night,5.8,4,4,72.9,74,Negative
+U0152,33,Female,College Student,RPG,1.8,12.8,Afternoon,7.0,1,8,92.2,94,Positive
+U0153,22,Female,Marketing Specialist,Casual,4.1,28.5,Evening,6.4,3,6,78.4,75,Negative
+U0154,32,Male,Student,Strategy,1.8,11.4,Afternoon,7.4,2,8,92.4,94,Positive
+U0155,17,Male,Designer,Strategy,3.5,23.9,Late Night,6.6,4,4,71.2,72,Negative
+U0156,28,Male,Marketing Specialist,FPS,2.6,18.9,Afternoon,7.0,2,8,92.8,93,Neutral
+U0157,17,Male,Software Engineer,MOBA,2.6,18.5,Morning,7.5,1,6,82.9,84,Neutral
+U0158,30,Male,Software Engineer,MOBA,3.1,21.7,Afternoon,7.3,2,6,79.6,82,Neutral
+U0159,34,Male,Designer,RPG,4.4,32.0,Afternoon,6.0,4,6,73.6,69,Negative
+U0160,25,Female,College Student,FPS,3.6,25.4,Afternoon,6.1,4,5,72.0,68,Negative
+U0161,26,Female,Marketing Specialist,Casual,3.4,24.6,Late Night,5.9,5,5,73.3,74,Negative
+U0162,24,Non-Binary,Software Engineer,FPS,3.0,19.9,Evening,7.4,4,7,82.4,80,Neutral
+U0163,26,Male,College Student,FPS,3.4,23.5,Afternoon,6.9,2,5,76.9,79,Negative
+U0164,21,Female,Software Engineer,FPS,2.9,19.7,Morning,6.3,2,6,90.1,87,Neutral
+U0165,35,Non-Binary,Designer,Strategy,0.5,2.8,Afternoon,8.1,1,9,98.0,97,Positive
+U0166,20,Male,College Student,MOBA,3.9,27.8,Evening,7.2,4,5,71.3,73,Negative
+U0167,25,Female,College Student,RPG,3.0,20.5,Afternoon,6.6,3,5,80.4,79,Neutral
+U0168,24,Male,Student,Strategy,3.7,27.6,Late Night,5.3,7,4,68.9,68,Negative
+U0169,34,Male,Designer,Strategy,3.8,26.3,Evening,6.8,3,5,75.5,74,Negative
+U0170,35,Male,Student,Strategy,4.4,32.8,Afternoon,6.0,4,5,74.1,71,Negative
+U0171,34,Female,Marketing Specialist,FPS,4.4,30.8,Afternoon,7.0,4,4,70.3,73,Negative
+U0172,27,Male,Student,FPS,3.1,21.8,Evening,7.0,4,7,83.7,83,Neutral
+U0173,21,Male,Software Engineer,Strategy,4.7,32.9,Evening,6.5,4,5,69.0,69,Negative
+U0174,19,Female,College Student,Sports,2.3,15.7,Morning,7.0,2,8,90.0,91,Neutral
+U0175,25,Male,Software Engineer,Strategy,3.0,22.5,Afternoon,6.9,5,5,73.6,73,Neutral
+U0176,25,Male,College Student,Sports,1.4,10.7,Evening,7.6,2,9,90.3,83,Positive
+U0177,36,Male,Data Analyst,FPS,0.7,3.1,Afternoon,7.8,2,7,82.9,84,Positive
+U0178,20,Male,Software Engineer,Strategy,3.0,19.7,Evening,7.3,3,6,87.3,87,Neutral
+U0179,24,Female,Marketing Specialist,Casual,3.2,23.5,Late Night,5.5,4,5,73.3,72,Negative
+U0180,19,Female,Student,Casual,5.3,38.3,Late Night,4.9,8,2,48.9,47,Negative
+U0181,26,Male,Software Engineer,Casual,3.7,25.1,Evening,6.9,3,5,74.8,70,Negative
+U0182,17,Male,Student,FPS,3.7,26.7,Evening,5.9,3,5,82.9,81,Negative
+U0183,18,Female,Student,MOBA,2.4,17.1,Evening,7.2,3,7,92.0,92,Neutral
+U0184,33,Male,Marketing Specialist,Strategy,1.4,8.3,Evening,7.3,2,7,92.6,91,Positive
+U0185,23,Female,Marketing Specialist,Sports,2.7,17.9,Evening,6.6,3,7,80.3,77,Neutral
+U0186,33,Male,Student,MOBA,5.3,35.8,Late Night,4.8,7,2,55.2,55,Negative
+U0187,30,Female,Designer,Sports,3.2,21.8,Morning,6.8,4,6,82.1,81,Negative
+U0188,21,Male,Software Engineer,RPG,5.0,34.5,Late Night,5.2,7,3,53.4,51,Negative
+U0189,33,Female,Software Engineer,Strategy,2.6,18.2,Morning,6.3,3,6,80.6,78,Neutral
+U0190,25,Male,Designer,MOBA,4.8,33.3,Evening,5.5,6,5,63.2,62,Negative
+U0191,35,Female,Student,MOBA,5.2,35.9,Morning,5.7,6,3,57.6,55,Negative
+U0192,23,Female,Data Analyst,Strategy,2.1,15.6,Evening,7.3,2,7,90.1,91,Neutral
+U0193,23,Female,Marketing Specialist,RPG,5.3,37.6,Late Night,5.5,7,4,59.8,57,Negative
+U0194,19,Female,College Student,Sports,2.7,18.9,Late Night,5.9,5,5,77.5,78,Negative
+U0195,32,Female,Data Analyst,Casual,1.7,11.5,Afternoon,7.5,1,9,98.0,95,Positive
+U0196,28,Non-Binary,Student,MOBA,1.1,7.4,Evening,7.9,2,9,93.2,95,Positive
+U0197,33,Female,Student,Casual,0.5,3.7,Evening,8.6,1,8,98.0,99,Positive
+U0198,25,Male,College Student,Sports,3.2,22.8,Late Night,6.3,4,5,76.4,76,Negative
+U0199,29,Male,Student,Casual,2.5,16.9,Afternoon,7.3,2,7,88.6,87,Neutral
+U0200,25,Female,Designer,FPS,3.9,26.7,Morning,6.9,5,5,76.2,75,Negative
+U0201,26,Male,College Student,Sports,1.2,7.1,Evening,7.6,2,7,93.6,95,Positive
+U0202,24,Male,Software Engineer,Casual,4.8,32.2,Evening,6.5,4,5,76.1,75,Negative
+U0203,28,Female,Student,Casual,4.1,27.6,Evening,6.2,5,4,67.6,67,Negative
+U0204,17,Female,Designer,Casual,1.3,8.8,Afternoon,7.5,3,7,95.0,99,Positive
+U0205,35,Male,Software Engineer,Sports,3.1,21.4,Evening,6.6,4,7,78.3,78,Neutral
+U0206,35,Female,Data Analyst,FPS,3.7,26.3,Evening,6.6,4,7,77.3,74,Negative
+U0207,29,Female,College Student,FPS,3.2,22.3,Evening,6.9,5,6,80.7,82,Negative
+U0208,19,Female,Student,Casual,1.7,12.3,Evening,8.0,2,7,88.2,92,Positive
+U0209,22,Non-Binary,Software Engineer,MOBA,5.3,36.3,Evening,5.3,5,5,72.5,74,Negative
+U0210,22,Non-Binary,Marketing Specialist,Sports,3.5,26.1,Evening,6.6,3,7,82.6,82,Negative
+U0211,18,Male,College Student,Strategy,4.1,28.5,Evening,7.1,5,7,73.2,70,Negative
+U0212,31,Male,Software Engineer,MOBA,2.9,21.0,Evening,7.5,3,7,88.3,88,Neutral
+U0213,23,Female,College Student,FPS,4.7,32.6,Evening,6.7,5,4,60.2,60,Negative
+U0214,19,Male,College Student,Casual,2.0,12.0,Afternoon,7.5,1,6,86.2,83,Neutral
+U0215,23,Male,College Student,Sports,2.6,17.8,Evening,7.2,1,7,93.3,98,Neutral
+U0216,22,Male,College Student,RPG,4.1,27.3,Late Night,5.3,5,4,70.5,70,Negative
+U0217,21,Female,Student,Strategy,0.9,5.9,Evening,8.1,1,9,98.0,97,Positive
+U0218,25,Male,College Student,FPS,4.2,28.4,Late Night,5.9,6,5,67.5,66,Negative
+U0219,30,Female,Student,Sports,1.3,10.1,Evening,8.0,1,6,87.9,89,Positive
+U0220,35,Male,College Student,FPS,1.4,10.1,Morning,7.0,1,6,84.9,83,Positive
+U0221,25,Female,College Student,FPS,2.9,21.4,Afternoon,6.5,4,5,76.0,77,Neutral
+U0222,29,Male,Data Analyst,RPG,3.3,22.9,Afternoon,8.0,5,4,74.2,76,Negative
+U0223,36,Male,Marketing Specialist,Sports,2.6,19.3,Late Night,6.8,6,7,75.8,78,Neutral
+U0224,29,Female,College Student,Sports,3.3,22.7,Late Night,6.3,4,6,80.3,79,Negative
+U0225,28,Female,College Student,MOBA,1.1,7.9,Evening,8.9,1,10,98.0,93,Positive
+U0226,35,Female,Software Engineer,FPS,3.0,22.0,Afternoon,7.2,3,7,86.7,84,Neutral
+U0227,21,Male,College Student,FPS,3.8,24.9,Evening,7.2,2,6,82.4,82,Negative
+U0228,32,Female,College Student,Casual,2.6,18.3,Morning,6.7,3,5,76.7,76,Neutral
+U0229,20,Female,Student,FPS,3.3,24.0,Late Night,5.4,5,5,80.5,79,Negative
+U0230,30,Male,Marketing Specialist,Strategy,2.8,17.9,Morning,7.2,3,6,79.4,83,Neutral
+U0231,21,Male,College Student,RPG,2.6,19.1,Late Night,6.4,3,6,87.3,88,Neutral
+U0232,26,Female,Marketing Specialist,Strategy,4.9,34.0,Late Night,5.2,7,3,60.2,60,Negative
+U0233,17,Male,Software Engineer,MOBA,3.1,20.8,Late Night,6.1,4,7,84.0,82,Negative
+U0234,34,Female,College Student,Casual,1.0,5.8,Afternoon,8.0,1,7,96.9,99,Positive
+U0235,32,Male,Marketing Specialist,Sports,2.1,14.8,Afternoon,7.4,1,7,95.0,99,Neutral
+U0236,31,Female,Data Analyst,Casual,2.7,19.6,Evening,7.6,3,7,80.8,80,Neutral
+U0237,33,Female,College Student,Sports,3.6,25.2,Evening,6.4,2,5,76.4,78,Negative
+U0238,30,Male,Student,Casual,0.5,3.9,Evening,8.7,1,8,98.0,99,Positive
+U0239,21,Female,Designer,RPG,1.7,11.7,Evening,7.0,1,8,88.7,88,Positive
+U0240,35,Male,Student,Casual,2.3,15.0,Afternoon,7.3,2,6,86.9,89,Neutral
+U0241,24,Male,Marketing Specialist,Strategy,1.8,13.4,Evening,7.2,4,6,82.7,82,Positive
+U0242,22,Male,College Student,RPG,2.9,20.2,Afternoon,7.4,6,6,79.8,77,Neutral
+U0243,25,Female,Software Engineer,MOBA,3.5,24.0,Evening,6.9,4,4,69.6,70,Negative
+U0244,32,Male,Data Analyst,Sports,2.6,19.4,Afternoon,7.1,4,6,75.4,77,Neutral
+U0245,22,Male,Data Analyst,FPS,0.5,3.9,Afternoon,8.3,1,8,98.0,99,Positive
+U0246,21,Male,College Student,Sports,3.4,24.6,Late Night,5.2,5,3,68.5,70,Negative
+U0247,30,Male,Student,RPG,2.2,14.9,Evening,7.7,5,6,81.9,84,Neutral
+U0248,20,Male,College Student,Strategy,1.9,12.2,Evening,6.5,3,6,89.7,93,Neutral
+U0249,26,Female,Data Analyst,MOBA,3.2,22.2,Late Night,5.7,4,5,72.9,73,Negative
+U0250,30,Male,Student,Casual,2.5,16.9,Afternoon,6.7,4,6,81.0,82,Neutral
+U0251,35,Male,College Student,Casual,0.5,3.2,Afternoon,7.7,3,7,92.4,93,Positive
+U0252,26,Male,Student,MOBA,4.8,32.4,Evening,5.9,5,4,63.8,66,Negative
+U0253,17,Non-Binary,Student,FPS,1.4,8.9,Afternoon,7.5,3,8,94.2,94,Positive
+U0254,25,Male,Marketing Specialist,FPS,2.8,20.3,Afternoon,6.2,5,3,65.2,62,Negative
+U0255,36,Male,Data Analyst,Casual,1.5,9.9,Evening,7.2,1,7,92.5,92,Positive
+U0256,26,Male,Data Analyst,Casual,4.5,31.8,Evening,6.8,4,5,75.4,79,Negative
+U0257,34,Male,College Student,Strategy,5.7,39.1,Late Night,5.2,7,2,55.9,60,Negative
+U0258,29,Female,Data Analyst,Casual,3.3,23.3,Evening,7.3,5,6,81.0,85,Negative
+U0259,33,Female,Designer,Casual,0.6,4.5,Evening,7.3,2,7,96.2,98,Positive
+U0260,21,Female,Student,MOBA,0.5,3.1,Evening,8.1,1,9,98.0,98,Positive
+U0261,32,Female,College Student,Strategy,3.9,27.5,Evening,6.8,3,4,77.9,74,Negative
+U0262,27,Male,Designer,FPS,4.2,29.3,Late Night,5.0,5,4,68.2,69,Negative
+U0263,28,Male,College Student,Strategy,4.4,30.4,Late Night,6.2,5,3,57.5,56,Negative
+U0264,33,Male,Marketing Specialist,Strategy,2.7,19.7,Afternoon,6.7,4,5,73.9,77,Neutral
+U0265,26,Female,Designer,FPS,2.7,19.0,Morning,7.7,4,5,75.9,77,Neutral
+U0266,36,Male,Software Engineer,MOBA,2.5,17.9,Evening,7.4,2,6,86.1,85,Neutral
+U0267,36,Male,Student,MOBA,2.6,18.3,Evening,6.4,5,6,82.2,82,Neutral
+U0268,28,Female,College Student,FPS,3.6,24.7,Late Night,5.5,7,4,62.7,59,Negative
+U0269,32,Male,College Student,FPS,3.6,25.4,Late Night,6.4,4,5,76.2,75,Negative
+U0270,34,Male,College Student,Sports,3.0,19.9,Late Night,5.9,5,5,73.2,70,Negative
+U0271,28,Female,Marketing Specialist,FPS,1.9,13.9,Evening,6.8,1,6,83.7,86,Neutral
+U0272,34,Female,Data Analyst,Casual,3.9,26.9,Morning,6.9,6,4,63.3,68,Negative
+U0273,20,Male,Data Analyst,Strategy,3.5,24.9,Afternoon,6.6,4,6,85.0,82,Negative
+U0274,17,Male,Data Analyst,MOBA,1.8,12.7,Afternoon,7.5,2,8,91.2,95,Positive
+U0275,28,Male,Designer,Casual,1.6,10.6,Evening,7.9,4,6,90.6,92,Positive
+U0276,31,Female,Student,MOBA,2.8,19.7,Evening,6.7,2,5,81.5,83,Neutral
+U0277,18,Female,Marketing Specialist,RPG,1.5,10.9,Afternoon,7.3,1,7,94.0,97,Positive
+U0278,30,Male,Software Engineer,Sports,3.6,23.7,Afternoon,7.5,4,6,83.8,83,Negative
+U0279,33,Male,Student,RPG,3.0,18.7,Evening,6.9,2,9,95.6,98,Neutral
+U0280,24,Male,Student,Casual,3.6,25.8,Afternoon,6.7,5,6,76.9,74,Negative
+U0281,18,Female,Software Engineer,FPS,3.0,21.4,Evening,7.3,2,7,91.0,95,Neutral
+U0282,36,Female,Data Analyst,FPS,3.6,25.2,Late Night,6.4,3,6,81.1,79,Negative
+U0283,32,Male,Data Analyst,Sports,5.3,36.9,Late Night,5.0,8,1,53.4,56,Negative
+U0284,34,Female,Designer,Sports,1.4,8.9,Evening,7.9,3,6,83.3,85,Positive
+U0285,21,Female,Marketing Specialist,MOBA,1.4,10.6,Afternoon,7.1,4,7,91.4,93,Positive
+U0286,24,Male,Data Analyst,RPG,4.2,29.7,Evening,6.4,5,5,66.4,67,Negative
+U0287,29,Non-Binary,Data Analyst,Casual,0.5,1.8,Evening,7.1,1,8,97.3,99,Positive
+U0288,34,Male,Data Analyst,Sports,4.0,29.1,Afternoon,7.4,4,4,72.8,76,Negative
+U0289,34,Male,Designer,MOBA,2.9,20.8,Afternoon,7.4,3,6,93.0,91,Neutral
+U0290,30,Male,Data Analyst,FPS,3.1,21.5,Evening,7.1,5,5,75.8,79,Neutral
+U0291,25,Male,Student,Strategy,3.8,25.4,Afternoon,6.3,3,4,67.1,69,Negative
+U0292,22,Male,Data Analyst,FPS,3.2,22.7,Afternoon,7.7,4,3,74.2,77,Negative
+U0293,32,Male,Software Engineer,RPG,3.6,25.8,Afternoon,5.8,4,6,80.0,87,Negative
+U0294,36,Male,Data Analyst,FPS,5.8,39.9,Late Night,5.0,7,3,61.7,68,Negative
+U0295,24,Female,Marketing Specialist,RPG,1.3,9.2,Afternoon,7.8,3,7,88.2,87,Positive
+U0296,24,Female,Data Analyst,Strategy,3.6,26.1,Evening,7.2,2,5,80.7,82,Negative
+U0297,35,Male,College Student,Sports,2.9,21.1,Afternoon,7.3,2,5,73.6,74,Neutral
+U0298,31,Non-Binary,College Student,RPG,2.6,17.1,Evening,6.5,3,7,85.0,87,Neutral
+U0299,20,Female,Software Engineer,MOBA,1.6,11.2,Afternoon,8.0,3,8,94.5,95,Positive
+U0300,35,Male,Software Engineer,RPG,1.5,11.1,Afternoon,7.2,3,6,84.4,82,Positive
+U0301,25,Male,College Student,RPG,1.7,12.4,Evening,8.2,1,9,98.0,96,Positive
+U0302,23,Non-Binary,College Student,Sports,2.6,18.1,Afternoon,6.8,4,8,86.4,84,Neutral
+U0303,24,Female,Designer,Casual,3.1,21.1,Evening,7.5,4,6,76.0,81,Neutral
+U0304,23,Male,Software Engineer,Strategy,2.9,20.9,Evening,5.9,4,7,75.7,75,Negative
+U0305,26,Female,College Student,Sports,1.8,12.6,Afternoon,7.4,1,7,91.8,95,Positive
+U0306,35,Non-Binary,Data Analyst,RPG,1.0,7.1,Evening,6.8,1,7,89.0,89,Neutral
+U0307,17,Male,Data Analyst,Sports,3.5,23.3,Evening,7.5,1,7,89.8,88,Negative
+U0308,22,Male,Marketing Specialist,FPS,3.3,22.7,Afternoon,7.0,4,5,79.9,81,Negative
+U0309,21,Male,College Student,FPS,3.1,21.8,Late Night,6.6,4,5,76.4,73,Neutral
+U0310,32,Female,Designer,Casual,3.7,25.4,Evening,6.6,4,6,83.3,77,Negative
+U0311,32,Male,Data Analyst,Sports,2.8,20.2,Late Night,6.3,4,6,77.7,78,Neutral
+U0312,17,Female,Marketing Specialist,Casual,2.1,14.7,Morning,7.1,1,8,97.9,96,Neutral
+U0313,20,Female,College Student,MOBA,4.0,27.6,Evening,6.8,3,5,76.4,72,Negative
+U0314,34,Male,College Student,FPS,1.1,6.7,Evening,7.7,1,8,85.4,83,Positive
+U0315,21,Female,Software Engineer,RPG,0.5,4.1,Evening,8.4,1,9,98.0,97,Positive
+U0316,26,Male,Data Analyst,Sports,2.5,17.6,Evening,7.9,2,8,92.5,92,Neutral
+U0317,24,Male,Data Analyst,Casual,2.3,15.8,Evening,6.8,4,7,94.1,92,Neutral
+U0318,18,Male,College Student,Casual,1.2,8.6,Afternoon,7.5,1,7,90.2,95,Positive
+U0319,26,Male,Marketing Specialist,FPS,3.5,24.9,Afternoon,6.6,4,6,79.7,75,Negative
+U0320,23,Male,Student,Sports,2.3,14.9,Afternoon,7.5,4,6,81.6,87,Neutral
+U0321,23,Male,Marketing Specialist,FPS,4.5,32.3,Late Night,5.1,7,3,56.5,58,Negative
+U0322,33,Male,Data Analyst,Casual,2.4,15.7,Evening,7.4,2,7,96.4,92,Neutral
+U0323,21,Male,Data Analyst,Casual,2.9,19.6,Evening,7.6,3,8,88.2,90,Neutral
+U0324,26,Female,Data Analyst,RPG,6.0,42.8,Evening,5.1,6,1,48.3,53,Negative
+U0325,35,Male,Software Engineer,RPG,5.5,38.1,Late Night,5.6,7,4,58.9,59,Negative
+U0326,33,Male,College Student,RPG,2.4,17.2,Afternoon,6.9,3,6,87.9,92,Neutral
+U0327,32,Male,College Student,RPG,1.5,10.5,Morning,7.0,3,7,83.1,83,Positive
+U0328,27,Male,Designer,Casual,4.7,33.2,Late Night,5.2,6,4,61.8,63,Negative
+U0329,31,Male,College Student,RPG,0.6,5.9,Evening,8.2,1,10,98.0,99,Positive
+U0330,32,Female,Marketing Specialist,RPG,1.2,7.4,Afternoon,8.3,1,9,98.0,99,Positive
+U0331,19,Female,Marketing Specialist,RPG,1.2,8.4,Evening,7.7,1,8,89.6,87,Positive
+U0332,21,Male,College Student,FPS,0.7,5.8,Evening,7.8,3,9,98.0,99,Positive
+U0333,31,Male,Student,Casual,0.5,3.5,Afternoon,8.0,1,9,98.0,94,Positive
+U0334,30,Male,Marketing Specialist,FPS,1.1,7.8,Evening,7.9,1,8,94.7,93,Positive
+U0335,36,Female,College Student,FPS,4.3,31.8,Afternoon,6.4,6,3,73.5,75,Negative
+U0336,21,Male,Marketing Specialist,Casual,3.3,23.1,Evening,7.2,3,3,71.9,71,Negative
+U0337,35,Female,Student,Strategy,1.8,13.0,Evening,7.3,2,7,88.5,92,Positive
+U0338,35,Male,College Student,Sports,3.7,25.9,Evening,6.8,5,6,77.8,74,Negative
+U0339,35,Female,Data Analyst,Strategy,2.3,16.6,Evening,7.4,2,8,90.0,88,Neutral
+U0340,35,Female,College Student,Casual,1.8,13.4,Afternoon,7.5,2,7,91.0,88,Positive
+U0341,19,Female,Student,FPS,3.4,22.5,Evening,6.3,5,5,76.9,81,Negative
+U0342,30,Non-Binary,Software Engineer,Strategy,5.3,36.7,Late Night,5.3,6,3,56.8,58,Negative
+U0343,34,Male,Designer,Sports,4.9,34.2,Late Night,5.6,6,3,56.7,61,Negative
+U0344,36,Female,Software Engineer,Strategy,1.6,12.1,Evening,7.7,2,7,94.7,93,Positive
+U0345,19,Male,Marketing Specialist,Sports,4.3,30.0,Evening,6.1,3,5,78.8,80,Negative
+U0346,19,Male,Student,Strategy,3.9,27.8,Late Night,5.8,6,5,65.9,66,Negative
+U0347,20,Male,College Student,Sports,2.3,16.3,Late Night,6.3,5,5,82.6,84,Neutral
+U0348,25,Male,Marketing Specialist,Strategy,2.6,17.6,Afternoon,6.2,3,6,83.6,84,Negative
+U0349,34,Male,Designer,RPG,2.1,14.3,Afternoon,7.3,3,7,82.4,85,Neutral
+U0350,36,Male,Software Engineer,RPG,4.3,31.2,Afternoon,6.1,4,5,67.6,68,Negative
+U0351,20,Female,College Student,MOBA,5.1,35.1,Late Night,5.1,8,3,66.4,68,Negative
+U0352,29,Male,Designer,Sports,5.0,34.3,Late Night,4.6,7,4,65.6,67,Negative
+U0353,27,Female,Data Analyst,Strategy,2.7,19.3,Evening,7.5,4,7,88.3,93,Neutral
+U0354,33,Male,Software Engineer,RPG,0.9,6.4,Morning,7.9,1,8,88.7,93,Positive
+U0355,18,Male,Data Analyst,FPS,1.2,7.0,Evening,7.9,2,8,87.2,88,Positive
+U0356,33,Male,College Student,Casual,0.5,3.1,Morning,8.2,2,8,95.2,91,Positive
+U0357,20,Female,Marketing Specialist,MOBA,2.2,15.7,Evening,7.0,4,7,86.7,90,Neutral
+U0358,22,Non-Binary,Student,FPS,3.7,25.6,Evening,6.1,2,6,79.7,79,Negative
+U0359,28,Female,Data Analyst,Casual,1.1,6.9,Afternoon,7.1,1,9,95.6,96,Positive
+U0360,33,Female,College Student,Strategy,2.2,16.0,Late Night,6.2,2,4,75.2,75,Negative
+U0361,34,Female,Data Analyst,Strategy,0.5,4.3,Evening,7.6,1,8,98.0,99,Positive
+U0362,21,Female,Software Engineer,Sports,3.6,24.8,Late Night,6.6,4,3,64.4,63,Negative
+U0363,32,Male,Marketing Specialist,MOBA,2.2,15.9,Afternoon,6.8,2,8,91.2,84,Neutral
+U0364,22,Non-Binary,College Student,RPG,3.4,24.8,Evening,7.0,4,6,83.4,86,Negative
+U0365,31,Female,Student,Casual,1.9,12.6,Afternoon,8.1,1,7,92.3,92,Neutral
+U0366,24,Female,Designer,Casual,3.6,25.0,Afternoon,6.4,5,5,73.7,72,Negative
+U0367,35,Male,Data Analyst,RPG,2.5,18.0,Evening,7.0,3,6,83.9,86,Neutral
+U0368,34,Female,Data Analyst,FPS,2.4,17.1,Evening,7.6,3,7,88.8,91,Neutral
+U0369,28,Female,Data Analyst,MOBA,3.0,21.6,Evening,6.9,1,8,92.4,93,Neutral
+U0370,31,Male,College Student,RPG,2.2,14.8,Afternoon,7.3,3,8,91.4,91,Neutral
+U0371,30,Male,College Student,Sports,2.8,19.4,Morning,7.9,4,7,81.6,83,Neutral
+U0372,28,Female,Designer,Sports,1.6,13.3,Late Night,6.8,2,8,90.9,93,Neutral
+U0373,31,Female,College Student,FPS,1.5,10.6,Evening,7.5,1,10,98.0,98,Positive
+U0374,27,Male,Designer,Strategy,1.9,14.1,Evening,6.9,5,6,82.8,84,Neutral
+U0375,33,Male,Marketing Specialist,Sports,2.5,18.5,Afternoon,7.2,3,6,80.5,78,Neutral
+U0376,30,Female,Software Engineer,Sports,2.0,13.5,Afternoon,7.2,3,8,89.2,88,Neutral
+U0377,18,Male,Data Analyst,Sports,3.2,22.5,Late Night,6.0,5,5,67.9,65,Negative
+U0378,22,Male,Software Engineer,Strategy,1.1,7.9,Afternoon,7.5,2,8,91.3,88,Positive
+U0379,35,Female,Marketing Specialist,Sports,4.3,30.3,Evening,6.2,3,4,75.8,76,Negative
+U0380,20,Male,Student,Casual,2.3,16.7,Evening,7.6,3,7,89.2,93,Neutral
+U0381,34,Female,Marketing Specialist,Strategy,4.9,34.2,Late Night,4.2,7,4,61.6,62,Negative
+U0382,25,Female,Designer,Strategy,7.0,49.1,Late Night,4.6,9,1,41.8,44,Negative
+U0383,32,Male,Software Engineer,RPG,2.3,16.9,Morning,6.9,2,6,80.1,82,Neutral
+U0384,22,Male,Designer,MOBA,2.8,19.8,Late Night,5.3,6,6,75.0,78,Negative
+U0385,36,Male,Designer,Casual,3.1,23.4,Evening,7.4,5,6,81.2,87,Neutral
+U0386,28,Male,Software Engineer,Strategy,0.5,4.2,Evening,7.6,1,7,94.1,91,Positive
+U0387,26,Female,Software Engineer,Sports,3.8,25.1,Evening,6.4,3,9,88.3,85,Negative
+U0388,21,Male,Software Engineer,FPS,4.3,30.1,Afternoon,6.4,6,6,74.7,72,Negative
+U0389,18,Male,Data Analyst,FPS,1.8,13.9,Afternoon,7.6,1,8,98.0,99,Positive
+U0390,27,Female,Student,MOBA,3.8,26.3,Afternoon,6.4,5,4,64.3,61,Negative
+U0391,28,Female,Marketing Specialist,MOBA,0.5,4.0,Evening,7.4,2,8,97.2,95,Positive
+U0392,32,Female,Student,MOBA,3.4,24.9,Evening,7.0,3,5,78.2,75,Negative
+U0393,22,Non-Binary,Student,MOBA,1.7,11.8,Evening,7.2,3,8,88.0,91,Positive
+U0394,32,Female,Data Analyst,RPG,2.9,21.3,Afternoon,6.2,3,5,73.9,73,Negative
+U0395,25,Female,Data Analyst,FPS,2.9,20.7,Evening,7.6,2,7,83.7,85,Neutral
+U0396,34,Male,Student,RPG,1.3,9.3,Evening,7.2,1,7,96.5,97,Positive
+U0397,36,Male,College Student,FPS,3.6,25.8,Late Night,6.1,4,6,83.4,85,Negative
+U0398,18,Male,Software Engineer,FPS,3.0,20.3,Morning,6.7,3,7,80.3,81,Neutral
+U0399,30,Male,Software Engineer,Strategy,3.0,22.4,Evening,7.1,4,4,81.6,85,Neutral
+U0400,24,Male,Software Engineer,MOBA,2.6,17.4,Evening,7.4,3,7,85.2,81,Neutral
+U0401,18,Female,Designer,Sports,1.4,9.2,Late Night,6.9,3,8,92.1,96,Neutral
+U0402,35,Male,Marketing Specialist,FPS,4.1,28.6,Afternoon,6.3,4,4,68.8,65,Negative
+U0403,30,Male,Student,Casual,1.1,7.7,Morning,7.4,1,10,98.0,99,Positive
+U0404,30,Male,Data Analyst,Casual,1.7,12.4,Evening,7.2,2,8,92.5,93,Positive
+U0405,35,Female,Designer,RPG,2.8,19.7,Late Night,7.0,4,7,80.5,80,Neutral
+U0406,30,Female,Student,Casual,4.9,34.3,Afternoon,6.2,5,3,64.6,68,Negative
+U0407,21,Male,Student,MOBA,3.5,24.9,Evening,6.6,2,6,85.2,87,Negative
+U0408,22,Male,Data Analyst,Casual,4.4,32.0,Late Night,6.3,7,3,60.5,61,Negative
+U0409,29,Male,Software Engineer,RPG,3.8,25.5,Late Night,6.1,3,6,73.4,71,Negative
+U0410,17,Female,Software Engineer,FPS,0.5,3.6,Evening,8.0,1,10,98.0,94,Positive
+U0411,25,Male,College Student,Casual,4.8,32.7,Afternoon,6.0,4,3,73.4,74,Negative
+U0412,26,Male,Student,RPG,2.1,15.1,Evening,7.1,2,7,89.1,89,Neutral
+U0413,21,Female,Student,Strategy,3.7,25.4,Late Night,5.8,6,3,65.0,67,Negative
+U0414,30,Male,Student,Casual,5.1,35.1,Late Night,5.5,6,1,55.6,52,Negative
+U0415,35,Female,Student,FPS,1.9,12.6,Evening,6.6,1,8,93.0,89,Neutral
+U0416,27,Female,Marketing Specialist,Strategy,3.3,23.4,Late Night,5.9,3,5,81.3,82,Negative
+U0417,23,Male,Marketing Specialist,MOBA,3.2,22.9,Afternoon,7.3,4,6,78.2,82,Negative
+U0418,31,Male,Data Analyst,MOBA,4.2,29.3,Evening,6.8,4,6,81.2,85,Negative
+U0419,21,Female,College Student,Strategy,3.7,26.1,Afternoon,7.2,1,6,80.4,83,Negative
+U0420,35,Female,Marketing Specialist,FPS,5.3,37.7,Late Night,5.2,7,3,56.5,58,Negative
+U0421,26,Male,College Student,Casual,1.8,10.6,Evening,7.0,3,6,85.6,89,Positive
+U0422,19,Female,Marketing Specialist,MOBA,0.5,3.7,Afternoon,7.6,1,7,95.7,97,Positive
+U0423,35,Female,Data Analyst,Sports,0.5,2.2,Afternoon,8.0,2,9,98.0,99,Positive
+U0424,29,Male,Marketing Specialist,RPG,3.0,20.0,Evening,6.4,2,6,83.2,86,Neutral
+U0425,32,Male,Data Analyst,FPS,3.1,22.2,Morning,6.4,2,6,82.7,86,Neutral
+U0426,20,Female,Data Analyst,Casual,5.2,35.9,Late Night,5.6,6,4,69.2,71,Negative
+U0427,36,Female,Software Engineer,Strategy,3.6,25.1,Evening,6.3,4,4,73.3,74,Negative
+U0428,28,Female,Software Engineer,Casual,1.1,7.5,Evening,6.8,2,8,94.7,95,Neutral
+U0429,24,Male,Software Engineer,Strategy,4.4,30.5,Late Night,6.1,6,4,74.3,76,Negative
+U0430,33,Female,Data Analyst,MOBA,2.0,13.7,Late Night,6.2,4,6,81.9,77,Negative
+U0431,17,Female,Designer,Sports,3.4,24.0,Evening,7.3,3,6,79.6,84,Negative
+U0432,27,Female,College Student,Casual,3.8,27.3,Evening,6.8,3,5,73.9,73,Negative
+U0433,25,Male,Marketing Specialist,FPS,1.4,11.0,Late Night,7.5,2,7,88.9,87,Positive
+U0434,22,Male,College Student,MOBA,3.5,24.5,Afternoon,7.6,4,5,76.3,79,Negative
+U0435,27,Non-Binary,College Student,Strategy,3.0,22.4,Late Night,5.9,5,6,73.7,73,Negative
+U0436,30,Female,Data Analyst,FPS,3.9,26.7,Afternoon,6.5,3,5,78.9,80,Negative
+U0437,34,Male,Marketing Specialist,Sports,4.5,31.7,Afternoon,7.7,6,5,73.1,72,Negative
+U0438,17,Female,Marketing Specialist,Casual,1.5,10.3,Afternoon,8.0,1,8,95.2,96,Positive
+U0439,26,Male,Designer,Casual,4.7,33.4,Late Night,5.9,5,4,67.2,67,Negative
+U0440,21,Male,Marketing Specialist,Strategy,4.7,34.1,Morning,5.7,6,3,65.1,63,Negative
+U0441,18,Male,Software Engineer,Casual,2.2,14.7,Afternoon,6.1,4,6,72.1,69,Negative
+U0442,20,Male,Marketing Specialist,RPG,3.7,26.2,Evening,6.6,4,6,75.6,70,Negative
+U0443,35,Female,Data Analyst,Casual,5.3,36.5,Late Night,5.0,6,2,53.2,53,Negative
+U0444,24,Male,College Student,FPS,2.5,17.6,Afternoon,6.4,3,7,85.3,88,Neutral
+U0445,36,Male,Student,FPS,3.0,21.3,Late Night,6.9,4,7,83.9,82,Neutral
+U0446,22,Male,Data Analyst,FPS,3.0,20.8,Evening,6.7,4,7,79.9,80,Neutral
+U0447,20,Male,College Student,FPS,2.6,17.2,Late Night,6.3,5,6,84.4,87,Neutral
+U0448,31,Female,Software Engineer,Strategy,5.2,35.4,Evening,6.2,5,5,72.2,72,Negative
+U0449,22,Male,Designer,Strategy,2.6,18.5,Evening,7.1,4,4,74.5,73,Neutral
+U0450,22,Male,Data Analyst,MOBA,4.1,28.4,Late Night,6.0,7,4,66.5,68,Negative
+U0451,32,Male,Designer,Sports,4.8,33.8,Late Night,5.3,7,3,60.8,60,Negative
+U0452,31,Female,Student,MOBA,3.4,24.8,Afternoon,6.6,1,7,87.0,93,Negative
+U0453,28,Male,Marketing Specialist,FPS,2.0,15.1,Afternoon,7.6,2,9,91.1,93,Neutral
+U0454,34,Male,Marketing Specialist,Casual,2.1,15.0,Afternoon,7.4,3,7,83.9,83,Neutral
+U0455,27,Male,Data Analyst,Sports,2.2,15.0,Afternoon,6.8,2,6,82.2,86,Neutral
+U0456,23,Male,Software Engineer,MOBA,3.7,26.4,Evening,5.9,4,5,75.2,74,Negative
+U0457,17,Female,Student,Sports,3.4,23.2,Evening,7.1,4,6,67.5,70,Negative
+U0458,20,Female,Software Engineer,RPG,4.7,32.4,Evening,6.6,5,3,67.5,68,Negative
+U0459,25,Female,Student,RPG,3.9,27.2,Morning,6.6,5,6,77.7,75,Negative
+U0460,26,Male,Data Analyst,FPS,2.6,19.1,Late Night,5.7,5,5,77.0,72,Negative
+U0461,28,Male,Software Engineer,Strategy,2.7,19.1,Evening,7.1,4,6,87.6,86,Neutral
+U0462,26,Female,College Student,Strategy,2.1,15.0,Afternoon,7.1,2,7,94.6,91,Neutral
+U0463,32,Female,College Student,MOBA,1.8,12.3,Morning,7.1,3,6,86.0,89,Positive
+U0464,32,Male,Data Analyst,RPG,3.3,23.8,Late Night,6.3,5,6,75.7,76,Negative
+U0465,17,Female,Marketing Specialist,FPS,2.2,15.2,Evening,7.9,2,6,88.7,89,Neutral
+U0466,19,Female,Data Analyst,Casual,3.0,20.7,Evening,6.7,3,7,85.8,79,Neutral
+U0467,28,Male,College Student,FPS,5.0,35.1,Evening,6.4,5,4,71.8,71,Negative
+U0468,26,Male,Software Engineer,MOBA,2.2,16.0,Evening,6.4,3,6,79.4,76,Neutral
+U0469,26,Male,Designer,Sports,3.4,23.1,Late Night,6.1,5,4,74.1,74,Negative
+U0470,23,Male,Software Engineer,Casual,2.7,18.2,Evening,7.5,5,7,83.5,82,Neutral
+U0471,25,Female,Designer,Strategy,5.5,38.2,Late Night,5.4,8,3,57.9,58,Negative
+U0472,23,Male,Marketing Specialist,Casual,3.5,23.6,Afternoon,6.5,4,6,78.4,78,Negative
+U0473,36,Female,Data Analyst,MOBA,4.3,29.7,Late Night,6.0,7,4,55.6,53,Negative
+U0474,32,Female,Designer,FPS,1.2,8.8,Evening,7.7,2,7,93.4,91,Positive
+U0475,17,Male,Marketing Specialist,RPG,4.1,28.2,Late Night,5.9,6,3,69.1,68,Negative
+U0476,26,Female,Student,MOBA,2.1,13.8,Evening,6.5,4,7,85.7,83,Neutral
+U0477,18,Male,Data Analyst,Strategy,2.8,19.4,Afternoon,6.8,3,7,87.1,90,Neutral
+U0478,17,Female,Data Analyst,Sports,1.9,12.6,Late Night,7.0,5,7,85.0,84,Neutral
+U0479,21,Female,College Student,Casual,2.9,19.3,Evening,6.2,5,8,84.5,85,Negative
+U0480,20,Female,College Student,Casual,3.6,26.2,Afternoon,6.9,4,7,79.8,79,Negative
+U0481,17,Male,Designer,MOBA,2.6,18.6,Afternoon,6.8,4,6,76.6,74,Neutral
+U0482,35,Male,Marketing Specialist,FPS,2.8,20.4,Afternoon,6.8,4,6,82.9,81,Neutral
+U0483,23,Female,Designer,Casual,2.1,14.6,Morning,7.9,4,6,88.8,85,Neutral
+U0484,23,Female,Marketing Specialist,FPS,3.0,20.4,Evening,6.9,4,5,78.6,78,Neutral
+U0485,22,Male,Marketing Specialist,Strategy,0.7,5.4,Evening,7.4,1,7,98.0,98,Positive
+U0486,23,Male,College Student,RPG,2.6,18.6,Evening,7.3,4,6,88.1,85,Neutral
+U0487,19,Male,Student,RPG,3.3,23.1,Afternoon,6.9,4,5,80.6,86,Negative
+U0488,17,Male,Software Engineer,FPS,2.0,13.4,Afternoon,7.0,3,7,93.6,90,Neutral
+U0489,33,Female,Designer,RPG,3.4,23.8,Evening,6.1,3,6,83.3,83,Negative
+U0490,21,Male,Student,RPG,3.4,24.3,Afternoon,5.9,7,5,77.6,76,Negative
+U0491,25,Female,Student,RPG,2.7,18.0,Afternoon,7.1,3,6,80.7,84,Neutral
+U0492,34,Male,Designer,Casual,3.1,21.5,Late Night,7.1,4,7,76.4,77,Neutral
+U0493,18,Male,Software Engineer,MOBA,3.4,23.3,Evening,6.3,4,6,80.7,84,Negative
+U0494,35,Male,College Student,RPG,3.9,27.1,Afternoon,6.1,5,4,66.2,63,Negative
+U0495,21,Male,Software Engineer,Strategy,3.0,21.8,Evening,6.5,5,6,77.3,79,Neutral
+U0496,21,Male,Student,Casual,4.9,35.5,Late Night,5.9,7,4,63.9,62,Negative
+U0497,35,Female,Data Analyst,FPS,2.3,16.5,Evening,7.4,3,7,82.1,86,Neutral
+U0498,30,Female,Data Analyst,Casual,3.5,24.7,Evening,6.6,5,5,69.8,65,Negative
+U0499,18,Male,Designer,Sports,3.2,23.1,Late Night,5.9,5,4,70.7,72,Negative
+U0500,36,Female,Data Analyst,MOBA,3.1,21.3,Evening,6.1,3,7,88.3,87,Negative
+U0501,29,Male,Marketing Specialist,Casual,3.6,26.4,Evening,6.6,6,6,74.2,71,Negative
+U0502,23,Male,College Student,Casual,6.0,41.3,Late Night,5.7,7,2,52.2,51,Negative
+U0503,17,Male,Designer,MOBA,3.4,23.4,Evening,6.4,5,4,74.4,78,Negative
+U0504,31,Male,Student,Strategy,2.6,19.0,Morning,6.8,5,6,78.9,82,Neutral
+U0505,24,Female,Marketing Specialist,RPG,1.9,13.2,Evening,7.3,5,6,82.6,81,Neutral
+U0506,36,Male,College Student,RPG,2.7,18.9,Afternoon,7.1,3,5,84.0,88,Neutral
+U0507,32,Female,Data Analyst,RPG,1.6,11.6,Evening,6.4,2,7,90.0,88,Neutral
+U0508,30,Male,Marketing Specialist,Casual,3.7,24.7,Late Night,6.9,5,5,72.0,74,Negative
+U0509,27,Male,College Student,RPG,4.4,31.0,Afternoon,6.5,6,4,69.2,65,Negative
+U0510,33,Female,Software Engineer,Strategy,3.4,25.3,Late Night,4.8,6,3,67.3,69,Negative
+U0511,17,Female,Data Analyst,RPG,2.2,15.7,Afternoon,7.3,3,7,89.4,91,Neutral
+U0512,29,Male,Marketing Specialist,MOBA,2.7,18.4,Evening,7.3,2,7,87.6,89,Neutral
+U0513,32,Female,Data Analyst,Strategy,3.4,24.0,Late Night,6.1,4,5,74.6,72,Negative
+U0514,32,Male,Student,FPS,1.2,9.2,Evening,7.6,3,6,91.2,92,Positive
+U0515,30,Male,Student,Sports,3.1,21.5,Afternoon,6.3,2,6,85.7,86,Neutral
+U0516,21,Non-Binary,Designer,Sports,2.9,20.3,Afternoon,7.7,4,6,79.2,81,Neutral
+U0517,23,Male,Marketing Specialist,Casual,3.6,25.4,Late Night,5.6,5,4,74.2,71,Negative
+U0518,24,Male,Software Engineer,RPG,2.1,14.7,Evening,8.1,4,6,81.0,82,Neutral
+U0519,17,Female,College Student,Casual,3.2,22.8,Afternoon,6.8,4,5,75.8,72,Negative
+U0520,31,Male,Student,FPS,2.8,19.5,Afternoon,6.9,3,6,79.4,76,Neutral
+U0521,29,Non-Binary,College Student,FPS,2.4,17.5,Morning,7.0,2,7,91.6,92,Neutral
+U0522,28,Female,Student,Casual,1.2,8.6,Evening,8.7,1,9,98.0,97,Positive
+U0523,19,Female,Data Analyst,MOBA,2.2,15.9,Evening,7.2,4,6,79.4,82,Neutral
+U0524,19,Female,Marketing Specialist,FPS,4.0,28.4,Evening,6.6,6,5,66.1,63,Negative
+U0525,20,Female,College Student,Strategy,3.0,21.1,Evening,7.7,3,6,81.2,80,Neutral
+U0526,27,Female,Data Analyst,Strategy,1.2,8.8,Afternoon,8.0,2,8,95.7,99,Positive
+U0527,31,Female,College Student,MOBA,4.9,34.9,Late Night,6.5,6,4,64.9,67,Negative
+U0528,32,Female,Software Engineer,FPS,4.6,31.2,Late Night,5.3,6,4,60.0,63,Negative
+U0529,22,Non-Binary,Designer,Sports,4.8,34.5,Late Night,5.5,7,2,52.1,53,Negative
+U0530,25,Female,Designer,MOBA,3.6,26.2,Evening,7.1,3,6,82.6,82,Negative
+U0531,21,Female,College Student,Casual,2.8,21.5,Late Night,6.0,4,7,82.3,86,Negative
+U0532,26,Female,Marketing Specialist,MOBA,3.5,22.9,Late Night,6.1,5,4,64.8,63,Negative
+U0533,28,Male,College Student,Strategy,5.3,37.0,Late Night,5.1,8,3,50.6,51,Negative
+U0534,32,Male,Data Analyst,RPG,2.2,14.2,Afternoon,7.7,1,7,92.3,89,Neutral
+U0535,29,Female,Student,Sports,1.3,9.7,Evening,7.9,2,7,87.1,81,Positive
+U0536,33,Male,Marketing Specialist,RPG,5.0,35.0,Late Night,5.3,6,3,62.4,60,Negative
+U0537,26,Female,Student,Strategy,5.5,39.1,Late Night,4.9,7,3,52.9,53,Negative
+U0538,35,Female,Designer,RPG,0.5,3.5,Evening,7.8,3,8,93.3,95,Positive
+U0539,28,Female,College Student,Sports,5.0,35.3,Evening,5.4,5,4,64.8,68,Negative
+U0540,19,Male,Software Engineer,Sports,3.9,28.1,Late Night,5.0,5,5,76.1,74,Negative
+U0541,21,Male,Data Analyst,Sports,3.6,24.9,Late Night,6.5,5,6,81.3,81,Negative
+U0542,25,Male,Software Engineer,Strategy,5.0,34.7,Late Night,6.0,7,2,57.9,57,Negative
+U0543,23,Male,Marketing Specialist,RPG,3.4,21.9,Late Night,5.7,4,6,70.6,75,Negative
+U0544,34,Male,Designer,Sports,2.5,17.1,Afternoon,8.0,2,8,93.3,93,Neutral
+U0545,25,Male,Data Analyst,Sports,2.1,15.7,Evening,8.1,2,7,86.0,87,Neutral
+U0546,19,Male,Designer,Sports,3.3,24.3,Evening,7.7,6,5,65.9,66,Negative
+U0547,28,Female,Marketing Specialist,FPS,3.8,27.3,Late Night,6.0,5,4,64.5,65,Negative
+U0548,25,Male,Software Engineer,Casual,3.9,27.1,Late Night,6.5,4,6,77.9,79,Negative
+U0549,34,Male,College Student,Casual,5.4,37.6,Late Night,5.3,7,2,52.6,53,Negative
+U0550,36,Female,Designer,FPS,2.5,18.5,Afternoon,7.0,2,7,83.6,86,Neutral
+U0551,30,Male,Data Analyst,MOBA,1.9,13.1,Afternoon,7.0,1,8,90.9,89,Neutral
+U0552,20,Male,Software Engineer,MOBA,2.0,15.1,Afternoon,7.2,3,7,82.6,84,Neutral
+U0553,30,Female,Software Engineer,Strategy,3.8,26.7,Evening,7.5,6,6,71.4,71,Negative
+U0554,27,Female,Software Engineer,MOBA,3.0,22.4,Evening,7.7,4,6,81.7,83,Neutral
+U0555,22,Male,Software Engineer,Sports,3.4,24.0,Afternoon,7.3,5,6,74.5,79,Negative
+U0556,29,Male,Designer,Casual,1.3,8.9,Evening,6.6,1,8,95.6,95,Neutral
+U0557,19,Male,Marketing Specialist,Casual,3.5,25.2,Evening,7.1,3,4,76.8,73,Negative
+U0558,32,Male,Marketing Specialist,FPS,4.2,30.2,Evening,6.0,3,3,68.4,70,Negative
+U0559,26,Female,Student,FPS,2.0,13.0,Late Night,7.1,4,5,84.9,84,Neutral
+U0560,18,Male,College Student,FPS,4.9,34.0,Late Night,5.1,8,3,52.9,50,Negative
+U0561,31,Male,Software Engineer,FPS,2.8,18.9,Late Night,5.3,4,5,77.5,76,Negative
+U0562,36,Male,Marketing Specialist,Strategy,3.4,23.3,Late Night,6.0,6,7,73.3,71,Negative
+U0563,28,Male,Designer,Sports,3.7,25.0,Evening,6.5,3,5,70.8,69,Negative
+U0564,23,Female,Student,MOBA,3.0,21.3,Late Night,5.6,5,5,75.0,71,Negative
+U0565,17,Male,Software Engineer,Sports,0.6,4.4,Evening,8.5,1,8,96.4,99,Positive
+U0566,23,Female,College Student,Sports,3.3,23.0,Evening,6.8,3,4,64.9,66,Negative
+U0567,18,Female,Student,MOBA,1.4,8.9,Evening,7.9,1,8,96.3,95,Positive
+U0568,17,Female,Marketing Specialist,Casual,2.4,16.6,Late Night,6.6,5,7,72.6,75,Neutral
+U0569,27,Female,Student,MOBA,2.9,20.0,Morning,6.6,3,6,77.2,73,Neutral
+U0570,27,Male,Student,FPS,1.4,11.4,Evening,7.8,4,8,95.7,98,Positive
+U0571,36,Female,Designer,Strategy,2.3,16.0,Evening,7.8,1,9,96.0,95,Neutral
+U0572,28,Female,Marketing Specialist,FPS,3.2,22.1,Evening,6.3,3,5,71.0,72,Negative
+U0573,28,Male,Student,Sports,3.3,24.0,Evening,6.4,1,5,81.1,78,Negative
+U0574,35,Female,Student,Sports,3.4,24.5,Evening,6.8,4,4,68.1,69,Negative
+U0575,20,Male,Designer,Sports,1.7,12.4,Evening,7.5,2,9,95.1,93,Positive
+U0576,21,Male,Software Engineer,Casual,3.1,22.9,Afternoon,6.6,1,8,89.8,92,Neutral
+U0577,33,Female,Marketing Specialist,MOBA,3.8,27.7,Late Night,6.6,6,5,67.1,71,Negative
+U0578,17,Male,Data Analyst,Sports,4.5,31.9,Late Night,6.8,7,4,64.6,62,Negative
+U0579,30,Male,Student,Casual,0.8,5.5,Afternoon,7.9,1,9,98.0,99,Positive
+U0580,32,Female,Student,Sports,6.1,42.4,Late Night,4.2,8,1,56.3,55,Negative
+U0581,32,Male,College Student,RPG,5.0,35.2,Evening,6.0,4,5,65.6,64,Negative
+U0582,18,Female,Data Analyst,Casual,4.5,33.2,Evening,6.2,7,5,69.0,73,Negative
+U0583,19,Female,Software Engineer,Strategy,1.1,7.9,Evening,7.8,1,8,97.4,97,Positive
+U0584,29,Female,Student,Sports,4.7,31.9,Late Night,5.8,6,5,71.8,68,Negative
+U0585,24,Male,Designer,FPS,3.7,26.3,Evening,5.8,5,4,69.5,70,Negative
+U0586,21,Female,Software Engineer,Casual,3.4,24.8,Evening,6.6,3,5,77.9,79,Negative
+U0587,21,Female,Student,Casual,1.7,12.5,Late Night,6.5,4,5,80.9,79,Neutral
+U0588,21,Female,Marketing Specialist,FPS,3.3,22.7,Afternoon,6.8,3,7,87.1,88,Negative
+U0589,29,Male,College Student,Casual,2.2,15.1,Afternoon,6.8,3,7,79.1,79,Neutral
+U0590,27,Female,Software Engineer,RPG,4.4,30.7,Evening,5.6,4,8,80.8,83,Negative
+U0591,23,Female,Software Engineer,FPS,4.0,27.2,Evening,5.7,3,4,69.2,70,Negative
+U0592,30,Non-Binary,Designer,MOBA,2.7,18.6,Morning,7.8,2,8,91.9,91,Neutral
+U0593,32,Non-Binary,Marketing Specialist,FPS,1.6,10.6,Morning,7.4,3,8,91.8,89,Positive
+U0594,18,Female,College Student,RPG,3.2,22.3,Evening,7.0,6,5,75.1,74,Negative
+U0595,22,Female,Student,Sports,4.8,34.3,Evening,5.7,7,4,65.6,66,Negative
+U0596,34,Male,College Student,Casual,1.3,10.0,Afternoon,7.5,3,7,93.1,89,Positive
+U0597,25,Male,Student,FPS,3.5,24.5,Morning,7.1,3,5,71.7,73,Negative
+U0598,23,Female,Data Analyst,Sports,3.8,28.0,Afternoon,6.6,6,3,70.4,73,Negative
+U0599,22,Male,Designer,Casual,3.2,22.5,Evening,7.2,4,4,75.9,74,Negative
+U0600,29,Female,Student,FPS,3.1,22.4,Evening,8.0,4,4,71.1,71,Neutral
+U0601,24,Male,Student,RPG,1.8,12.9,Evening,7.2,3,7,83.9,81,Positive
+U0602,24,Female,Designer,MOBA,3.4,23.6,Late Night,5.0,6,4,71.4,75,Negative
+U0603,34,Female,Student,MOBA,3.8,25.3,Afternoon,6.9,4,5,71.0,69,Negative
+U0604,33,Male,Marketing Specialist,Sports,0.9,7.7,Evening,8.0,1,8,97.2,98,Positive
+U0605,18,Female,College Student,Strategy,3.6,25.2,Evening,6.1,5,4,73.6,73,Negative
+U0606,20,Male,Software Engineer,Strategy,3.1,21.7,Late Night,7.1,5,6,71.6,76,Neutral
+U0607,26,Male,Designer,Strategy,2.7,17.9,Evening,6.9,2,5,79.6,82,Neutral
+U0608,24,Male,College Student,RPG,6.0,41.0,Late Night,4.3,9,1,49.0,47,Negative
+U0609,23,Female,Student,Casual,1.8,12.6,Evening,7.2,3,7,84.5,88,Positive
+U0610,24,Male,Software Engineer,Sports,2.3,16.1,Morning,7.6,1,7,98.0,97,Neutral
+U0611,19,Male,College Student,MOBA,2.6,18.4,Afternoon,7.8,1,9,95.5,99,Neutral
+U0612,26,Male,Designer,FPS,2.0,14.6,Evening,7.5,3,8,91.2,90,Neutral
+U0613,19,Male,College Student,MOBA,3.3,23.0,Evening,7.4,3,7,86.6,86,Negative
+U0614,30,Female,Designer,MOBA,4.5,31.4,Late Night,5.5,5,3,58.6,58,Negative
+U0615,19,Male,Data Analyst,Strategy,1.1,8.6,Evening,7.4,1,7,97.3,97,Positive
+U0616,23,Male,Marketing Specialist,MOBA,4.1,28.1,Late Night,5.8,4,5,65.7,66,Negative
+U0617,23,Female,Data Analyst,MOBA,2.4,15.1,Evening,7.5,3,6,83.7,87,Neutral
+U0618,17,Male,College Student,FPS,1.8,13.0,Afternoon,7.0,3,7,84.2,85,Positive
+U0619,35,Male,Marketing Specialist,Strategy,3.4,24.6,Evening,6.4,3,4,76.3,74,Negative
+U0620,20,Male,Designer,Strategy,2.2,15.1,Afternoon,7.1,2,6,85.9,86,Neutral
+U0621,29,Female,College Student,Casual,2.3,14.5,Evening,7.6,1,7,92.8,95,Neutral
+U0622,21,Female,Marketing Specialist,Strategy,0.7,4.4,Morning,8.1,2,7,89.8,88,Positive
+U0623,24,Male,College Student,Strategy,4.6,32.7,Late Night,6.0,4,5,72.3,71,Negative
+U0624,29,Female,College Student,RPG,0.9,4.3,Evening,8.6,1,9,98.0,99,Positive
+U0625,20,Female,Student,MOBA,1.3,8.3,Afternoon,7.7,2,7,90.7,88,Positive
+U0626,22,Male,Designer,FPS,2.3,15.7,Evening,7.2,2,7,86.2,83,Neutral
+U0627,35,Female,Student,RPG,4.3,28.9,Evening,6.1,5,4,66.8,66,Negative
+U0628,30,Male,Software Engineer,FPS,4.0,27.3,Late Night,6.0,7,5,65.9,65,Negative
+U0629,17,Female,Data Analyst,Sports,3.3,24.3,Late Night,7.1,6,6,77.2,74,Negative
+U0630,35,Male,Student,MOBA,3.1,21.4,Evening,7.3,3,7,90.0,88,Neutral
+U0631,27,Female,Student,FPS,4.2,30.0,Late Night,5.3,6,4,64.8,65,Negative
+U0632,20,Male,Marketing Specialist,Casual,0.6,2.9,Afternoon,7.9,1,10,98.0,96,Positive
+U0633,19,Female,Data Analyst,Casual,0.8,6.0,Afternoon,8.4,1,10,98.0,99,Positive
+U0634,24,Male,Marketing Specialist,FPS,2.9,19.2,Evening,6.6,3,5,75.1,78,Neutral
+U0635,27,Male,Marketing Specialist,MOBA,2.1,14.9,Evening,6.5,2,7,78.7,82,Neutral
+U0636,36,Female,Designer,RPG,2.6,18.9,Evening,7.9,4,7,92.8,95,Neutral
+U0637,26,Female,Software Engineer,MOBA,3.5,24.3,Evening,6.8,3,6,80.4,80,Negative
+U0638,24,Non-Binary,Designer,Strategy,3.8,26.3,Late Night,5.8,5,5,72.6,74,Negative
+U0639,33,Male,College Student,MOBA,4.0,27.1,Late Night,4.8,5,3,67.2,70,Negative
+U0640,26,Female,Marketing Specialist,MOBA,2.8,18.9,Late Night,6.0,4,7,85.4,90,Negative
+U0641,34,Male,Student,RPG,3.2,23.2,Evening,6.6,3,6,85.9,85,Negative
+U0642,22,Male,Designer,Sports,4.5,31.9,Late Night,6.1,6,5,65.6,63,Negative
+U0643,17,Female,College Student,RPG,5.6,39.5,Late Night,5.4,6,4,60.2,59,Negative
+U0644,33,Male,Marketing Specialist,FPS,4.7,33.1,Late Night,5.2,4,3,63.3,65,Negative
+U0645,26,Female,Student,Strategy,1.2,7.1,Evening,7.2,1,7,95.6,99,Positive
+U0646,30,Female,Student,Strategy,3.2,22.8,Evening,6.2,5,5,74.9,78,Negative
+U0647,34,Female,College Student,Sports,0.6,4.9,Afternoon,8.3,3,9,92.8,94,Positive
+U0648,22,Male,Student,RPG,3.1,21.6,Evening,6.8,5,4,74.7,76,Neutral
+U0649,18,Male,Student,RPG,1.6,11.9,Evening,7.4,1,8,89.7,89,Positive
+U0650,24,Male,Student,RPG,4.0,26.9,Evening,7.5,6,3,65.4,70,Negative
+U0651,30,Male,Student,RPG,3.3,24.5,Evening,6.5,4,7,84.2,81,Negative
+U0652,35,Male,College Student,Sports,4.4,29.9,Evening,6.9,5,5,67.4,66,Negative
+U0653,18,Female,Data Analyst,RPG,2.8,19.7,Late Night,5.8,1,8,89.4,91,Negative
+U0654,24,Non-Binary,Student,Casual,5.4,38.1,Morning,5.7,6,2,52.5,55,Negative
+U0655,36,Male,Student,Sports,0.8,6.8,Evening,8.1,2,8,98.0,99,Positive
+U0656,31,Female,Designer,Strategy,5.1,34.8,Evening,5.6,5,4,64.8,65,Negative
+U0657,18,Female,Designer,Casual,2.5,16.4,Evening,7.9,1,7,84.4,86,Neutral
+U0658,35,Female,Designer,Sports,3.6,24.4,Late Night,5.2,4,5,77.8,79,Negative
+U0659,32,Female,Designer,Strategy,3.1,21.2,Evening,7.2,4,5,79.8,79,Neutral
+U0660,17,Female,Data Analyst,FPS,3.8,25.7,Evening,6.8,4,5,70.1,72,Negative
+U0661,22,Female,College Student,MOBA,5.7,40.6,Late Night,5.5,9,2,54.5,56,Negative
+U0662,17,Male,Designer,Sports,3.0,21.2,Evening,6.9,4,5,79.2,78,Neutral
+U0663,31,Male,Designer,FPS,2.2,15.4,Afternoon,7.5,2,8,98.0,99,Neutral
+U0664,22,Male,Software Engineer,Casual,4.2,30.5,Afternoon,6.6,4,6,73.0,73,Negative
+U0665,31,Male,College Student,Sports,2.5,18.1,Evening,7.0,3,6,90.8,95,Neutral
+U0666,23,Male,Student,Sports,1.5,11.3,Afternoon,7.9,1,9,98.0,99,Positive
+U0667,30,Male,Software Engineer,FPS,2.6,18.1,Evening,7.3,3,7,89.2,88,Neutral
+U0668,36,Female,Software Engineer,Sports,3.7,26.3,Evening,5.9,3,6,67.8,67,Negative
+U0669,31,Male,Software Engineer,Sports,3.8,25.4,Late Night,6.0,5,5,67.8,68,Negative
+U0670,19,Male,College Student,Strategy,2.0,14.1,Evening,7.6,2,8,94.3,95,Neutral
+U0671,36,Male,College Student,FPS,2.3,16.1,Late Night,6.0,3,6,72.0,71,Negative
+U0672,21,Female,College Student,MOBA,2.1,13.9,Evening,7.4,4,8,81.7,80,Neutral
+U0673,22,Male,College Student,Sports,3.6,25.0,Afternoon,6.3,2,6,84.0,86,Negative
+U0674,34,Male,Designer,Strategy,4.2,28.0,Evening,6.9,4,4,72.2,67,Negative
+U0675,32,Male,Data Analyst,Sports,4.7,31.5,Afternoon,6.9,6,3,62.7,60,Negative
+U0676,27,Female,Data Analyst,RPG,2.8,20.2,Morning,6.8,2,7,86.3,84,Neutral
+U0677,20,Female,Student,Sports,4.0,27.6,Evening,5.9,4,5,76.6,76,Negative
+U0678,20,Female,Designer,Strategy,3.8,25.8,Late Night,5.5,6,4,66.6,67,Negative
+U0679,34,Female,College Student,RPG,4.2,29.8,Evening,6.7,4,4,72.8,78,Negative
+U0680,30,Male,Data Analyst,MOBA,2.2,15.0,Evening,6.7,2,8,87.7,88,Neutral
+U0681,23,Male,Student,Strategy,4.5,29.9,Late Night,4.9,6,4,67.3,68,Negative
+U0682,26,Male,Marketing Specialist,MOBA,2.9,21.2,Afternoon,7.7,4,5,79.2,79,Neutral
+U0683,23,Male,Marketing Specialist,Sports,3.7,25.0,Evening,7.0,3,6,87.2,86,Negative
+U0684,22,Male,College Student,Sports,6.8,48.2,Late Night,4.6,7,2,59.0,60,Negative
+U0685,20,Male,Marketing Specialist,Strategy,2.4,16.3,Afternoon,6.7,3,7,89.7,88,Neutral
+U0686,33,Female,Student,Sports,0.7,4.4,Evening,7.7,1,10,98.0,99,Positive
+U0687,22,Female,Software Engineer,FPS,2.8,18.7,Afternoon,6.2,3,5,74.6,73,Negative
+U0688,35,Female,Designer,Sports,2.6,17.2,Afternoon,6.6,2,7,81.9,84,Neutral
+U0689,24,Male,Marketing Specialist,MOBA,5.1,35.5,Late Night,5.0,7,2,55.9,56,Negative
+U0690,28,Male,Data Analyst,Casual,4.3,29.3,Late Night,5.0,7,5,65.6,65,Negative
+U0691,29,Female,College Student,RPG,2.4,17.7,Evening,7.2,3,6,85.7,85,Neutral
+U0692,28,Male,Student,RPG,2.4,15.5,Evening,8.0,5,7,80.1,80,Neutral
+U0693,27,Male,Marketing Specialist,Casual,0.5,3.5,Evening,8.3,1,8,95.3,94,Positive
+U0694,17,Male,Data Analyst,Sports,3.1,21.5,Late Night,6.4,4,5,73.6,73,Neutral
+U0695,25,Male,Designer,MOBA,3.0,20.9,Late Night,6.4,4,4,69.4,76,Neutral
+U0696,18,Female,Student,Casual,2.0,13.6,Evening,6.9,3,6,87.6,91,Neutral
+U0697,36,Non-Binary,Student,Sports,1.6,12.8,Afternoon,7.5,3,6,90.6,91,Positive
+U0698,17,Male,Marketing Specialist,Strategy,0.5,4.0,Evening,8.0,1,8,95.8,99,Positive
+U0699,35,Male,Data Analyst,Sports,3.5,25.4,Evening,7.5,3,5,78.2,77,Negative
+U0700,34,Non-Binary,Data Analyst,MOBA,2.4,17.4,Evening,7.7,2,6,90.5,93,Neutral
+U0701,27,Male,College Student,Sports,1.8,12.5,Evening,7.8,3,6,81.4,76,Neutral
+U0702,22,Male,Designer,FPS,3.5,24.5,Evening,6.3,6,5,71.7,75,Negative
+U0703,21,Male,Designer,Casual,5.0,34.9,Late Night,6.1,6,4,62.3,61,Negative
+U0704,33,Female,Data Analyst,Casual,4.8,34.0,Afternoon,5.3,5,5,61.5,60,Negative
+U0705,21,Female,Designer,Strategy,4.2,29.2,Morning,6.3,4,5,73.4,72,Negative
+U0706,36,Female,Marketing Specialist,MOBA,2.7,18.6,Evening,7.4,4,6,83.8,82,Neutral
+U0707,36,Male,Software Engineer,Sports,3.4,24.0,Late Night,5.8,2,7,81.5,85,Negative
+U0708,34,Female,Software Engineer,RPG,1.7,12.6,Afternoon,7.5,2,9,98.0,99,Positive
+U0709,32,Male,College Student,Strategy,2.0,14.3,Morning,7.1,1,7,95.8,95,Neutral
+U0710,24,Male,Designer,Strategy,3.2,22.3,Evening,7.0,5,6,67.5,71,Negative
+U0711,31,Non-Binary,Software Engineer,Sports,2.6,18.4,Late Night,6.7,5,6,80.4,79,Neutral
+U0712,25,Female,Marketing Specialist,RPG,3.1,22.1,Afternoon,6.8,4,5,81.8,85,Neutral
+U0713,19,Male,Marketing Specialist,MOBA,2.2,15.5,Afternoon,7.1,1,8,95.6,96,Neutral
+U0714,17,Male,Student,Strategy,4.9,33.5,Evening,5.9,5,3,66.0,70,Negative
+U0715,31,Female,Data Analyst,Strategy,5.3,38.2,Late Night,5.0,5,4,63.6,66,Negative
+U0716,24,Male,Data Analyst,Casual,2.6,18.7,Late Night,5.9,4,5,72.7,68,Negative
+U0717,19,Male,Student,RPG,0.5,4.2,Evening,7.7,1,8,98.0,98,Positive
+U0718,36,Female,College Student,Sports,1.5,11.3,Afternoon,6.5,4,6,86.3,88,Neutral
+U0719,26,Male,Marketing Specialist,Sports,2.1,14.3,Afternoon,7.4,2,7,92.0,96,Neutral
+U0720,36,Male,Designer,Casual,2.9,20.8,Afternoon,7.0,4,6,72.8,73,Neutral
+U0721,33,Female,College Student,FPS,2.4,16.7,Evening,6.2,2,5,78.9,80,Negative
+U0722,24,Female,Data Analyst,Strategy,2.9,20.5,Late Night,6.6,5,5,74.6,77,Neutral
+U0723,18,Female,Designer,Casual,3.4,24.4,Afternoon,5.7,4,6,80.8,83,Negative
+U0724,25,Male,College Student,FPS,2.0,13.0,Evening,6.9,2,7,87.7,86,Neutral
+U0725,21,Female,Data Analyst,FPS,3.6,24.9,Evening,7.8,5,6,74.3,74,Negative
+U0726,27,Male,Student,Sports,4.7,32.4,Evening,5.9,6,4,67.0,67,Negative
+U0727,23,Male,Designer,MOBA,1.6,11.9,Evening,7.3,3,8,94.7,96,Positive
+U0728,17,Female,Software Engineer,RPG,3.3,23.5,Late Night,6.2,6,3,66.5,68,Negative
+U0729,18,Male,Software Engineer,FPS,2.2,14.8,Afternoon,7.3,4,5,79.3,81,Neutral
+U0730,23,Female,Software Engineer,Sports,2.7,18.7,Morning,7.6,3,6,82.3,79,Neutral
+U0731,29,Male,Designer,RPG,1.5,10.6,Afternoon,7.3,1,7,97.2,96,Positive
+U0732,32,Female,Marketing Specialist,FPS,3.1,22.3,Late Night,6.1,5,5,71.0,72,Negative
+U0733,21,Female,Designer,RPG,4.5,31.5,Late Night,4.9,4,5,66.6,64,Negative
+U0734,32,Male,Software Engineer,RPG,3.2,22.2,Late Night,6.8,3,5,77.6,79,Negative
+U0735,29,Male,Designer,RPG,3.0,21.6,Evening,6.0,2,7,92.4,95,Negative
+U0736,19,Male,Student,FPS,1.6,10.7,Afternoon,7.5,3,7,89.1,92,Positive
+U0737,25,Non-Binary,Designer,MOBA,5.1,35.0,Evening,6.1,6,4,59.9,58,Negative
+U0738,18,Male,Designer,Sports,2.7,18.2,Evening,7.3,1,6,85.5,84,Neutral
+U0739,29,Female,College Student,FPS,3.6,24.1,Evening,7.7,3,6,81.2,83,Negative
+U0740,28,Female,Marketing Specialist,Sports,3.8,26.4,Evening,6.6,4,5,72.9,76,Negative
+U0741,20,Male,Software Engineer,Casual,4.8,34.2,Afternoon,6.3,5,6,76.5,77,Negative
+U0742,35,Male,Student,MOBA,2.4,17.1,Morning,6.8,2,7,90.3,89,Neutral
+U0743,22,Male,Data Analyst,Casual,5.1,37.3,Evening,5.2,6,3,65.0,65,Negative
+U0744,17,Male,Marketing Specialist,Sports,2.1,13.9,Late Night,6.8,3,6,84.4,89,Neutral
+U0745,18,Male,Software Engineer,Strategy,5.7,40.0,Late Night,5.0,6,1,52.2,53,Negative
+U0746,23,Male,Student,Strategy,0.7,4.5,Afternoon,7.0,1,8,98.0,93,Positive
+U0747,23,Male,Designer,FPS,6.1,42.3,Late Night,5.3,8,1,50.6,52,Negative
+U0748,32,Female,Marketing Specialist,FPS,4.8,32.6,Afternoon,5.9,6,3,66.8,66,Negative
+U0749,28,Female,Marketing Specialist,RPG,2.4,17.3,Afternoon,7.5,1,8,86.1,86,Neutral
+U0750,30,Female,Designer,MOBA,3.6,26.5,Late Night,6.8,3,5,71.4,71,Negative
+U0751,36,Male,Data Analyst,Sports,0.8,5.1,Evening,8.1,1,9,98.0,99,Positive
+U0752,17,Male,Student,Sports,2.5,15.9,Late Night,5.5,4,6,80.9,77,Negative
+U0753,21,Female,Software Engineer,Strategy,1.8,11.9,Afternoon,7.4,4,8,82.8,83,Positive
+U0754,19,Non-Binary,College Student,Strategy,1.7,12.0,Late Night,7.4,4,8,90.8,91,Positive
+U0755,35,Male,Software Engineer,Sports,2.2,15.9,Evening,7.8,3,7,92.6,96,Neutral
+U0756,27,Female,Student,RPG,2.9,21.1,Morning,6.9,3,7,79.3,77,Neutral
+U0757,32,Male,Software Engineer,Casual,3.3,23.2,Evening,7.0,4,6,79.4,78,Negative
+U0758,27,Male,Data Analyst,MOBA,3.0,21.3,Late Night,6.3,4,4,74.8,72,Neutral
+U0759,21,Male,Student,Strategy,2.3,15.8,Evening,7.0,3,6,89.4,88,Neutral
+U0760,28,Male,College Student,Casual,3.4,23.1,Afternoon,5.8,4,5,76.2,74,Negative
+U0761,25,Male,Student,Strategy,2.2,15.9,Late Night,5.9,4,5,72.4,68,Negative
+U0762,20,Female,Data Analyst,Casual,3.7,24.5,Late Night,5.7,4,5,73.8,77,Negative
+U0763,25,Female,Designer,RPG,2.5,17.9,Afternoon,7.2,3,5,79.9,82,Neutral
+U0764,35,Female,Student,Strategy,4.3,30.8,Late Night,5.2,6,4,63.8,64,Negative
+U0765,36,Male,Designer,Sports,1.8,13.2,Evening,7.7,3,7,94.6,96,Positive
+U0766,28,Female,College Student,MOBA,2.5,17.5,Evening,7.4,2,5,81.7,78,Neutral
+U0767,33,Female,Marketing Specialist,Strategy,2.6,17.1,Late Night,6.6,3,7,78.3,76,Neutral
+U0768,30,Female,College Student,Casual,2.8,19.8,Late Night,5.6,5,6,76.1,76,Negative
+U0769,23,Male,Student,FPS,3.3,23.0,Evening,6.3,4,6,76.1,72,Negative
+U0770,18,Male,Student,Casual,1.3,7.5,Evening,7.7,2,7,94.1,99,Positive
+U0771,34,Female,Designer,Casual,1.2,9.0,Late Night,6.7,1,7,91.2,91,Neutral
+U0772,21,Female,Student,MOBA,0.8,6.3,Evening,7.5,1,6,85.0,85,Positive
+U0773,18,Male,Software Engineer,Casual,6.9,48.0,Late Night,4.8,8,3,50.7,49,Negative
+U0774,20,Male,Student,Casual,1.8,12.8,Evening,6.7,4,8,91.9,92,Neutral
+U0775,29,Female,Data Analyst,FPS,3.3,23.2,Afternoon,7.4,3,7,82.4,82,Negative
+U0776,35,Male,Designer,Sports,3.4,23.3,Late Night,6.3,4,7,73.3,76,Negative
+U0777,26,Female,Designer,MOBA,2.9,20.8,Evening,7.4,3,6,84.3,85,Neutral
+U0778,36,Male,Software Engineer,Casual,3.4,22.6,Evening,6.2,4,5,80.0,80,Negative
+U0779,17,Male,Designer,MOBA,5.2,36.9,Late Night,5.2,6,2,59.6,60,Negative
+U0780,28,Female,Student,Strategy,2.9,19.3,Afternoon,6.8,1,7,98.0,99,Neutral
+U0781,18,Female,Designer,MOBA,3.6,24.5,Afternoon,7.7,3,6,86.6,88,Negative
+U0782,28,Female,Marketing Specialist,Sports,3.8,26.6,Late Night,6.6,4,5,81.6,76,Negative
+U0783,18,Male,Data Analyst,Strategy,4.2,30.4,Late Night,5.1,7,3,58.1,61,Negative
+U0784,23,Male,Marketing Specialist,MOBA,2.6,17.3,Morning,7.6,3,5,84.8,81,Neutral
+U0785,29,Male,Marketing Specialist,Casual,5.1,36.2,Late Night,4.7,5,5,68.8,70,Negative
+U0786,24,Female,Marketing Specialist,RPG,3.3,24.0,Afternoon,7.7,3,6,79.5,74,Negative
+U0787,22,Male,Data Analyst,FPS,3.3,23.0,Morning,7.2,5,5,71.0,72,Negative
+U0788,35,Male,Software Engineer,FPS,0.7,4.7,Morning,8.6,1,9,98.0,99,Positive
+U0789,33,Male,Data Analyst,Casual,6.0,41.3,Late Night,5.3,6,2,49.2,48,Negative
+U0790,36,Female,College Student,Strategy,4.5,31.9,Late Night,5.0,6,3,60.5,61,Negative
+U0791,30,Female,Designer,Casual,2.8,19.1,Late Night,6.2,5,6,78.9,83,Negative
+U0792,36,Male,Designer,Casual,5.0,34.3,Late Night,5.6,7,3,64.4,69,Negative
+U0793,30,Male,Student,FPS,2.3,15.7,Evening,7.1,3,7,86.3,89,Neutral
+U0794,17,Non-Binary,Designer,MOBA,1.0,6.8,Late Night,7.2,1,9,95.6,99,Positive
+U0795,32,Male,College Student,FPS,2.6,18.1,Afternoon,7.1,2,7,92.6,95,Neutral
+U0796,32,Male,Marketing Specialist,Casual,5.8,41.4,Late Night,4.9,7,1,49.0,48,Negative
+U0797,24,Male,Software Engineer,Sports,2.8,19.4,Afternoon,6.2,4,6,76.5,79,Negative
+U0798,27,Male,Designer,RPG,3.9,26.9,Evening,7.4,3,8,85.3,91,Negative
+U0799,18,Female,Student,Strategy,1.0,6.5,Evening,8.3,1,10,98.0,98,Positive
+U0800,30,Female,Data Analyst,Casual,2.2,14.9,Evening,7.8,2,6,84.6,86,Neutral
+U0801,28,Male,Designer,Sports,4.6,33.1,Afternoon,6.4,4,5,67.9,67,Negative
+U0802,19,Female,Data Analyst,Sports,3.0,20.4,Evening,7.4,3,8,84.4,82,Neutral
+U0803,23,Male,Software Engineer,Strategy,5.3,37.5,Late Night,4.6,7,1,57.7,56,Negative
+U0804,22,Female,Student,FPS,2.2,14.2,Evening,7.1,2,7,93.4,97,Neutral
+U0805,24,Male,Marketing Specialist,Casual,4.7,32.8,Late Night,5.4,7,4,59.4,58,Negative
+U0806,26,Male,Designer,Strategy,1.7,12.7,Evening,7.8,2,7,85.0,85,Positive
+U0807,21,Male,Data Analyst,Sports,2.1,14.1,Late Night,6.9,4,7,86.7,87,Neutral
+U0808,17,Male,Student,Strategy,2.4,17.1,Morning,6.9,3,7,89.0,87,Neutral
+U0809,19,Male,College Student,Sports,1.9,12.6,Afternoon,8.1,2,7,94.3,95,Neutral
+U0810,33,Male,Designer,Sports,2.2,15.4,Late Night,5.8,3,5,76.4,77,Negative
+U0811,24,Female,Student,MOBA,3.1,22.1,Afternoon,6.7,4,6,80.4,80,Neutral
+U0812,17,Male,Designer,FPS,1.4,8.6,Evening,7.8,1,8,98.0,99,Positive
+U0813,31,Male,Software Engineer,MOBA,3.9,28.6,Morning,6.2,7,4,65.9,68,Negative
+U0814,19,Female,Marketing Specialist,FPS,6.0,42.7,Late Night,5.0,8,1,47.2,44,Negative
+U0815,26,Female,College Student,FPS,1.6,10.0,Afternoon,7.5,1,8,98.0,99,Positive
+U0816,32,Male,Designer,RPG,3.0,21.3,Evening,7.2,4,6,82.5,82,Neutral
+U0817,18,Male,Designer,MOBA,4.9,35.0,Afternoon,5.3,6,3,66.9,70,Negative
+U0818,26,Male,Designer,Strategy,4.0,27.1,Evening,6.6,4,5,78.0,77,Negative
+U0819,33,Male,Data Analyst,FPS,3.3,23.4,Late Night,5.6,3,5,76.1,73,Negative
+U0820,28,Male,Data Analyst,FPS,4.7,33.0,Late Night,5.5,4,2,60.1,59,Negative
+U0821,22,Female,Data Analyst,FPS,2.7,18.7,Evening,8.0,2,6,86.1,93,Neutral
+U0822,31,Female,Software Engineer,MOBA,1.3,9.6,Morning,7.1,2,7,94.2,97,Positive
+U0823,29,Male,Student,Strategy,3.0,20.7,Afternoon,6.9,3,6,89.6,94,Neutral
+U0824,35,Female,College Student,RPG,3.6,25.9,Afternoon,6.0,3,4,71.8,70,Negative
+U0825,20,Female,Student,Casual,2.3,15.9,Evening,7.6,3,8,81.9,89,Neutral
+U0826,18,Male,Data Analyst,MOBA,3.6,26.2,Morning,7.0,5,5,72.8,71,Negative
+U0827,19,Female,Data Analyst,Sports,2.8,18.5,Evening,6.9,4,7,84.6,88,Neutral
+U0828,24,Male,Data Analyst,MOBA,3.1,21.6,Morning,6.9,3,7,78.8,77,Neutral
+U0829,21,Male,Designer,Sports,1.1,7.7,Afternoon,8.3,1,9,98.0,95,Positive
+U0830,25,Male,Data Analyst,Sports,2.4,17.3,Evening,8.6,2,6,88.2,90,Neutral
+U0831,28,Female,Data Analyst,RPG,1.2,7.9,Afternoon,7.6,3,9,92.8,91,Positive
+U0832,30,Male,Designer,Strategy,1.0,6.2,Evening,8.1,3,7,91.9,94,Positive
+U0833,31,Male,Marketing Specialist,FPS,4.5,31.3,Late Night,5.2,6,3,56.8,58,Negative
+U0834,18,Male,Marketing Specialist,Casual,4.9,33.3,Late Night,5.6,5,5,64.7,64,Negative
+U0835,21,Female,Designer,MOBA,2.5,17.7,Afternoon,7.2,2,9,98.0,99,Neutral
+U0836,30,Male,Marketing Specialist,Casual,4.0,27.9,Late Night,5.8,7,4,70.6,72,Negative
+U0837,20,Female,College Student,Casual,2.3,15.5,Evening,6.8,2,7,88.4,90,Neutral
+U0838,32,Male,Designer,FPS,1.9,13.7,Evening,7.8,3,6,84.2,84,Neutral
+U0839,17,Male,Data Analyst,FPS,4.7,32.4,Late Night,5.8,4,4,60.4,61,Negative
+U0840,24,Male,College Student,Sports,3.1,22.2,Evening,7.2,4,7,78.1,78,Neutral
+U0841,25,Male,Data Analyst,FPS,2.1,15.1,Afternoon,7.0,2,7,93.7,93,Neutral
+U0842,30,Non-Binary,College Student,MOBA,0.7,4.3,Evening,7.4,3,8,90.9,89,Positive
+U0843,24,Female,Software Engineer,FPS,3.1,22.5,Evening,7.1,3,7,86.2,87,Neutral
+U0844,19,Male,Student,RPG,2.9,20.3,Evening,7.3,2,6,85.8,87,Neutral
+U0845,34,Female,College Student,RPG,3.4,23.5,Late Night,5.5,6,5,66.5,68,Negative
+U0846,31,Non-Binary,Marketing Specialist,Casual,4.3,30.1,Late Night,4.9,5,4,62.1,61,Negative
+U0847,21,Female,Designer,MOBA,1.7,11.8,Late Night,6.4,3,7,81.5,83,Neutral
+U0848,22,Male,Marketing Specialist,RPG,1.4,9.7,Afternoon,8.3,3,7,90.0,93,Positive
+U0849,18,Male,Software Engineer,Casual,5.2,38.2,Late Night,5.2,7,3,58.9,57,Negative
+U0850,29,Male,Student,Strategy,3.1,21.9,Morning,6.8,5,6,81.3,84,Neutral
+U0851,22,Male,Marketing Specialist,Casual,3.6,25.3,Evening,6.6,3,5,72.0,75,Negative
+U0852,25,Female,Student,Sports,2.0,14.3,Morning,7.4,4,5,80.7,81,Neutral
+U0853,24,Female,Student,Sports,3.7,27.1,Evening,6.1,5,4,64.4,65,Negative
+U0854,20,Non-Binary,Marketing Specialist,MOBA,2.5,16.9,Afternoon,7.5,3,7,81.0,84,Neutral
+U0855,20,Male,Student,FPS,3.7,26.6,Afternoon,6.1,4,5,76.4,81,Negative
+U0856,31,Female,College Student,FPS,2.2,16.2,Evening,6.9,2,8,89.8,94,Neutral
+U0857,31,Female,Marketing Specialist,FPS,3.6,24.9,Late Night,5.7,3,6,73.4,78,Negative
+U0858,25,Female,College Student,RPG,2.0,14.1,Evening,7.2,3,7,88.5,86,Neutral
+U0859,36,Female,College Student,Strategy,3.2,22.3,Evening,6.9,3,6,76.8,76,Negative
+U0860,19,Female,Marketing Specialist,Casual,4.2,29.4,Late Night,5.6,5,4,65.6,61,Negative
+U0861,33,Non-Binary,Student,Sports,1.4,9.2,Morning,7.4,3,8,98.0,99,Positive
+U0862,21,Male,Data Analyst,RPG,5.5,38.6,Late Night,5.8,5,5,69.7,71,Negative
+U0863,28,Male,Software Engineer,FPS,2.4,16.3,Evening,7.0,3,6,85.6,84,Neutral
+U0864,25,Female,Software Engineer,RPG,1.8,12.7,Evening,7.5,2,7,94.7,93,Positive
+U0865,32,Female,College Student,Strategy,3.8,25.6,Late Night,5.3,4,4,60.9,61,Negative
+U0866,30,Male,Software Engineer,Strategy,5.0,34.2,Evening,6.1,5,5,72.9,72,Negative
+U0867,17,Male,Software Engineer,MOBA,2.7,19.0,Late Night,5.9,3,5,74.3,75,Negative
+U0868,32,Male,College Student,Sports,1.3,10.4,Afternoon,7.9,1,8,98.0,97,Positive
+U0869,22,Male,College Student,Sports,3.7,25.6,Late Night,6.3,5,5,70.9,66,Negative
+U0870,28,Male,Student,Casual,2.5,16.6,Late Night,6.8,4,6,78.3,76,Neutral
+U0871,34,Female,College Student,Sports,2.3,15.5,Afternoon,6.9,3,6,78.9,80,Neutral
+U0872,25,Female,Designer,Sports,3.5,24.1,Afternoon,6.3,3,5,80.4,82,Negative
+U0873,21,Female,College Student,RPG,4.2,28.7,Afternoon,6.6,3,6,79.2,81,Negative
+U0874,17,Female,Software Engineer,Casual,2.7,19.8,Afternoon,7.6,4,7,84.3,82,Neutral
+U0875,19,Non-Binary,College Student,MOBA,2.6,18.3,Afternoon,7.2,4,6,75.3,76,Neutral
+U0876,23,Female,College Student,FPS,2.3,15.6,Late Night,6.5,4,7,90.2,89,Neutral
+U0877,27,Male,Software Engineer,FPS,3.9,27.1,Late Night,5.5,7,4,69.8,73,Negative
+U0878,33,Male,Software Engineer,Casual,3.8,27.7,Evening,6.9,2,7,75.8,78,Negative
+U0879,35,Male,Marketing Specialist,Sports,3.8,26.8,Evening,6.1,6,5,65.5,68,Negative
+U0880,20,Female,Data Analyst,Sports,0.6,4.7,Evening,8.1,2,9,98.0,95,Positive
+U0881,19,Non-Binary,Designer,Sports,4.4,30.1,Late Night,5.7,5,3,67.6,66,Negative
+U0882,29,Male,Marketing Specialist,FPS,2.6,19.4,Afternoon,7.2,4,4,75.9,77,Neutral
+U0883,22,Male,Student,RPG,2.5,16.6,Evening,7.1,3,7,86.0,89,Neutral
+U0884,30,Female,Student,FPS,0.5,4.1,Evening,7.1,3,8,91.0,93,Positive
+U0885,26,Female,Data Analyst,FPS,0.6,4.4,Afternoon,8.5,1,7,96.7,99,Positive
+U0886,25,Female,Student,RPG,2.3,16.8,Late Night,6.1,3,7,76.7,76,Negative
+U0887,28,Male,Data Analyst,RPG,2.1,14.7,Evening,6.9,4,8,90.7,90,Neutral
+U0888,24,Male,Designer,Strategy,2.9,20.6,Late Night,6.3,5,4,67.3,66,Negative
+U0889,26,Female,College Student,MOBA,2.4,16.7,Morning,6.2,4,6,76.0,75,Negative
+U0890,27,Male,Software Engineer,Sports,4.3,31.2,Afternoon,6.6,5,3,64.0,66,Negative
+U0891,36,Female,College Student,Casual,3.1,21.3,Afternoon,6.7,3,6,82.4,79,Neutral
+U0892,32,Male,College Student,RPG,2.6,19.0,Morning,7.2,3,5,85.7,83,Neutral
+U0893,33,Male,Student,RPG,4.8,34.0,Late Night,5.7,7,1,47.6,47,Negative
+U0894,27,Female,Data Analyst,Sports,2.3,16.2,Evening,7.3,3,7,83.1,81,Neutral
+U0895,26,Female,Student,Casual,0.8,5.7,Evening,8.9,2,8,98.0,95,Positive
+U0896,27,Male,Data Analyst,RPG,6.0,41.3,Late Night,5.0,9,1,48.8,48,Negative
+U0897,23,Male,Designer,Casual,3.4,23.9,Evening,6.5,5,4,62.3,60,Negative
+U0898,19,Female,Marketing Specialist,FPS,2.4,16.9,Evening,7.2,4,7,83.5,81,Neutral
+U0899,29,Female,College Student,MOBA,1.3,9.8,Evening,7.3,2,7,89.6,85,Positive
+U0900,32,Female,College Student,Casual,1.9,13.2,Late Night,6.8,2,7,85.5,86,Neutral
+U0901,18,Female,Software Engineer,FPS,4.4,32.0,Afternoon,7.0,5,4,68.3,71,Negative
+U0902,34,Male,Student,RPG,2.9,20.5,Evening,7.4,3,6,85.6,86,Neutral
+U0903,26,Male,Data Analyst,Casual,4.2,30.3,Late Night,5.5,6,3,65.5,65,Negative
+U0904,35,Female,Data Analyst,MOBA,3.7,25.7,Evening,6.2,3,4,69.9,70,Negative
+U0905,22,Female,Data Analyst,RPG,3.5,24.4,Evening,7.0,5,6,73.3,75,Negative
+U0906,35,Male,Student,Strategy,4.1,28.1,Late Night,5.9,5,4,70.0,69,Negative
+U0907,26,Female,Designer,Strategy,4.1,28.7,Late Night,5.8,5,5,76.2,76,Negative
+U0908,34,Male,Marketing Specialist,Casual,4.4,30.0,Late Night,5.9,5,2,60.1,61,Negative
+U0909,36,Male,Designer,Casual,4.9,34.7,Late Night,5.5,5,3,58.1,62,Negative
+U0910,25,Male,Designer,MOBA,1.4,9.6,Evening,7.9,2,7,97.2,95,Positive
+U0911,28,Female,Student,RPG,1.3,9.1,Afternoon,7.6,2,9,98.0,94,Positive
+U0912,33,Non-Binary,Student,Casual,5.2,36.0,Late Night,5.3,8,2,51.0,54,Negative
+U0913,28,Female,Software Engineer,RPG,2.3,15.8,Evening,7.2,3,6,79.8,79,Neutral
+U0914,18,Male,Marketing Specialist,Casual,3.2,21.5,Afternoon,7.4,4,7,84.1,83,Negative
+U0915,21,Male,College Student,MOBA,4.3,30.3,Late Night,6.5,5,4,70.0,73,Negative
+U0916,33,Male,Marketing Specialist,Sports,2.7,18.3,Afternoon,6.4,4,5,75.3,74,Neutral
+U0917,34,Male,Marketing Specialist,Strategy,5.7,41.2,Late Night,4.2,8,1,49.0,47,Negative
+U0918,26,Female,Student,Sports,4.0,28.3,Late Night,6.0,5,4,75.3,75,Negative
+U0919,33,Non-Binary,Data Analyst,Strategy,4.9,34.4,Late Night,5.2,7,2,54.7,55,Negative
+U0920,29,Non-Binary,Marketing Specialist,FPS,0.5,3.9,Afternoon,7.3,1,8,93.2,92,Positive
+U0921,32,Female,Software Engineer,Casual,2.1,13.6,Evening,7.0,2,8,89.9,86,Neutral
+U0922,20,Male,Student,Casual,4.3,31.1,Evening,6.3,3,5,74.9,77,Negative
+U0923,23,Male,Software Engineer,Sports,2.2,14.9,Afternoon,7.0,5,7,82.1,84,Neutral
+U0924,23,Male,College Student,Sports,5.9,41.1,Afternoon,5.6,5,2,57.0,57,Negative
+U0925,24,Male,Data Analyst,Strategy,3.6,25.8,Afternoon,6.9,3,4,79.0,80,Negative
+U0926,19,Male,Designer,RPG,2.8,19.9,Afternoon,6.6,3,6,84.6,88,Neutral
+U0927,19,Male,Designer,RPG,2.1,15.6,Evening,7.2,3,7,92.4,91,Neutral
+U0928,23,Male,College Student,Strategy,1.3,9.8,Evening,7.0,2,9,97.5,93,Positive
+U0929,33,Non-Binary,Student,Casual,2.9,21.4,Morning,7.5,1,8,84.2,80,Neutral
+U0930,31,Female,Software Engineer,MOBA,2.8,18.7,Evening,7.3,1,7,91.3,92,Neutral
+U0931,26,Male,Software Engineer,Casual,3.2,22.1,Late Night,5.3,4,5,66.4,69,Negative
+U0932,21,Male,Designer,FPS,3.2,23.9,Evening,6.6,4,6,80.8,74,Negative
+U0933,24,Male,Data Analyst,Sports,3.4,23.9,Afternoon,7.0,3,5,85.7,83,Negative
+U0934,23,Male,Data Analyst,MOBA,3.9,27.6,Late Night,5.8,5,5,65.4,67,Negative
+U0935,29,Male,Data Analyst,Casual,2.6,17.6,Evening,7.6,1,7,84.3,86,Neutral
+U0936,23,Female,Software Engineer,RPG,3.4,23.8,Evening,6.9,4,6,78.0,81,Negative
+U0937,32,Non-Binary,Designer,Casual,4.0,27.3,Evening,7.0,2,6,76.2,75,Negative
+U0938,26,Male,Designer,Strategy,3.0,20.4,Evening,7.0,3,7,90.6,89,Neutral
+U0939,21,Male,Software Engineer,Strategy,5.4,37.2,Late Night,5.5,7,3,60.0,63,Negative
+U0940,27,Male,Software Engineer,RPG,3.1,21.1,Afternoon,7.0,3,6,74.7,77,Neutral
+U0941,20,Female,Data Analyst,RPG,3.0,21.5,Late Night,5.5,5,5,73.9,72,Negative
+U0942,30,Female,Marketing Specialist,Casual,1.8,13.0,Evening,7.6,3,9,95.6,96,Positive
+U0943,31,Male,Software Engineer,Sports,1.9,13.0,Evening,6.5,1,7,86.8,88,Neutral
+U0944,27,Male,College Student,FPS,4.4,30.4,Afternoon,6.9,5,5,76.5,80,Negative
+U0945,30,Male,Designer,RPG,2.8,19.6,Evening,6.8,3,6,85.7,86,Neutral
+U0946,35,Male,Data Analyst,Casual,3.1,21.3,Afternoon,6.7,1,8,91.4,92,Neutral
+U0947,34,Male,College Student,Casual,2.3,14.4,Afternoon,6.3,2,7,82.3,81,Neutral
+U0948,24,Male,Software Engineer,MOBA,4.6,32.2,Late Night,5.2,7,6,66.3,68,Negative
+U0949,17,Male,Student,Casual,3.4,22.9,Evening,7.0,3,6,87.2,93,Negative
+U0950,35,Female,Data Analyst,Casual,4.4,30.3,Afternoon,6.6,4,3,68.6,65,Negative
+U0951,33,Female,Designer,Sports,3.9,27.6,Late Night,5.8,7,5,69.7,71,Negative
+U0952,29,Male,Marketing Specialist,MOBA,3.2,22.0,Evening,6.5,4,5,72.7,70,Negative
+U0953,26,Female,Marketing Specialist,Sports,0.5,2.3,Evening,8.1,1,9,98.0,96,Positive
+U0954,28,Male,Student,Casual,2.8,19.6,Late Night,6.5,5,6,79.5,79,Neutral
+U0955,30,Female,Marketing Specialist,Sports,2.8,18.7,Afternoon,7.3,3,7,91.2,94,Neutral
+U0956,23,Female,Designer,Casual,4.5,31.0,Afternoon,6.5,3,6,74.5,72,Negative
+U0957,29,Female,College Student,Sports,3.9,26.6,Evening,6.5,7,4,69.2,73,Negative
+U0958,26,Male,College Student,MOBA,3.6,24.5,Late Night,6.5,6,4,65.8,66,Negative
+U0959,23,Male,Data Analyst,FPS,4.4,30.3,Late Night,5.4,5,5,63.6,66,Negative
+U0960,31,Male,Designer,Strategy,3.5,25.4,Evening,7.5,1,6,87.9,89,Negative
+U0961,30,Male,Data Analyst,Strategy,3.6,25.4,Evening,6.9,3,7,88.8,87,Negative
+U0962,23,Male,College Student,MOBA,3.5,24.6,Afternoon,6.9,3,6,79.4,81,Negative
+U0963,33,Male,Student,RPG,3.3,22.2,Afternoon,6.8,1,7,94.8,98,Negative
+U0964,19,Female,College Student,Strategy,4.1,29.1,Afternoon,6.3,2,4,71.5,72,Negative
+U0965,30,Female,College Student,MOBA,4.3,29.6,Late Night,5.4,6,4,63.1,70,Negative
+U0966,17,Male,Marketing Specialist,MOBA,2.7,19.6,Morning,7.2,3,5,76.7,78,Neutral
+U0967,18,Female,Software Engineer,RPG,2.8,19.1,Evening,7.0,2,6,93.5,88,Neutral
+U0968,32,Male,Data Analyst,FPS,2.4,17.6,Late Night,7.3,5,7,79.6,85,Neutral
+U0969,35,Male,Data Analyst,FPS,2.6,18.5,Evening,6.4,2,7,85.6,81,Neutral
+U0970,23,Male,Data Analyst,MOBA,1.9,13.3,Afternoon,7.4,4,8,94.1,92,Neutral
+U0971,36,Female,Data Analyst,MOBA,2.5,18.0,Evening,7.0,2,6,92.2,93,Neutral
+U0972,31,Male,Data Analyst,MOBA,0.5,3.8,Evening,7.2,3,8,92.2,92,Positive
+U0973,33,Non-Binary,College Student,FPS,2.0,14.2,Late Night,6.5,4,7,88.4,89,Neutral
+U0974,17,Male,Student,MOBA,3.8,26.9,Afternoon,5.9,4,6,76.7,77,Negative
+U0975,24,Female,Software Engineer,Casual,3.9,26.8,Evening,6.8,5,5,71.3,71,Negative
+U0976,33,Male,Software Engineer,Sports,2.8,20.4,Afternoon,7.0,5,6,77.8,79,Neutral
+U0977,31,Female,Designer,RPG,3.9,26.4,Late Night,5.5,5,4,70.9,70,Negative
+U0978,22,Male,Software Engineer,MOBA,3.7,27.2,Afternoon,5.6,3,6,75.8,72,Negative
+U0979,36,Male,Marketing Specialist,RPG,3.1,23.2,Evening,6.9,3,6,87.2,86,Neutral
+U0980,33,Male,Software Engineer,Casual,3.3,22.7,Evening,7.3,3,5,83.5,84,Negative
+U0981,28,Male,Designer,Casual,3.5,24.0,Late Night,6.1,5,7,73.3,75,Negative
+U0982,35,Female,Student,Strategy,2.4,16.1,Evening,6.9,3,6,88.7,91,Neutral
+U0983,20,Male,Designer,Casual,3.5,24.9,Late Night,6.2,6,3,72.3,76,Negative
+U0984,32,Female,Designer,FPS,3.3,23.6,Evening,7.6,3,6,72.7,72,Negative
+U0985,28,Non-Binary,Marketing Specialist,RPG,2.4,16.5,Late Night,6.7,2,6,84.6,84,Neutral
+U0986,28,Female,College Student,FPS,1.7,11.1,Evening,7.7,4,6,82.7,84,Positive
+U0987,27,Male,Marketing Specialist,Sports,2.3,15.6,Late Night,6.3,3,7,83.7,82,Neutral
+U0988,32,Female,Marketing Specialist,MOBA,2.1,14.3,Evening,7.2,3,6,83.2,84,Neutral
+U0989,33,Male,Marketing Specialist,Casual,1.4,10.2,Afternoon,7.9,3,8,95.2,94,Positive
+U0990,26,Male,Software Engineer,RPG,3.6,24.5,Evening,7.0,4,5,73.8,70,Negative
+U0991,31,Male,Marketing Specialist,Sports,5.0,34.7,Evening,5.8,4,3,64.5,64,Negative
+U0992,36,Female,Software Engineer,Sports,3.8,26.4,Late Night,6.5,5,5,74.3,72,Negative
+U0993,18,Male,Student,MOBA,4.5,31.8,Evening,6.6,3,4,73.5,73,Negative
+U0994,30,Male,Software Engineer,Strategy,1.6,10.8,Evening,7.3,2,7,90.3,89,Positive
+U0995,33,Male,Marketing Specialist,RPG,3.8,26.4,Evening,6.7,4,5,73.7,74,Negative
+U0996,36,Female,Designer,Sports,3.0,22.7,Late Night,5.7,5,5,72.5,72,Negative
+U0997,21,Female,Student,MOBA,4.6,31.6,Late Night,6.1,7,3,70.9,71,Negative
+U0998,25,Female,College Student,Strategy,5.2,36.9,Late Night,6.5,8,4,66.5,70,Negative
+U0999,28,Female,College Student,FPS,3.4,24.3,Late Night,5.5,4,6,83.4,82,Negative
+U1000,33,Male,Software Engineer,MOBA,3.9,28.0,Evening,6.0,3,6,85.5,87,Negative

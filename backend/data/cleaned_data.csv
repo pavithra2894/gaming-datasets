@@ -1,0 +1,11 @@
+User_ID,Age,Gender,Occupation,Game_Type,Daily_Gaming_Hours,Weekly_Gaming_Hours,Primary_Gaming_Time,Sleep_Hours,Stress_Level,Focus_Level,Academic_or_Work_Score,Productivity_Level,Performance_Impact
+U0001,20,Male,Student,FPS,4.8,33.6,Late Night,5.4,8,4,60.0,58,Negative
+U0002,24,Female,Software Engineer,Strategy,1.2,8.4,Evening,7.6,3,9,89.0,91,Positive
+U0003,19,Male,College Student,MOBA,3.9,27.3,Late Night,5.8,7,5,65.0,64,Negative
+U0004,28,Female,Data Analyst,Casual,0.9,6.3,Evening,8.1,2,9,92.0,93,Positive
+U0005,22,Non-Binary,Designer,RPG,2.4,16.8,Evening,6.8,5,7,78.0,77,Neutral
+U0006,21,Male,College Student,FPS,5.4,37.8,Late Night,5.1,9,4,54.0,52,Negative
+U0007,31,Female,Marketing Specialist,Casual,1.1,7.7,Afternoon,7.4,3,8,86.0,88,Positive
+U0008,26,Male,Software Engineer,MOBA,2.8,19.6,Evening,6.5,6,7,74.0,75,Neutral
+U0009,18,Female,Student,Sports,1.6,11.2,Afternoon,7.3,4,8,82.0,84,Neutral
+U0010,29,Male,Data Analyst,Strategy,3.2,22.4,Late Night,6.2,7,6,70.0,71,Negative
